@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-11-26T10:35:56Z",
+  "generatedAt": "2026-12-03T13:22:15Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -1734,12 +1734,12 @@
       "name": "whisperbox_core",
       "versions": [
         {
-          "releasedAt": "2026-11-23T14:16:06Z",
-          "publisherRef": "whisperbox_core-v1.1.6",
+          "releasedAt": "2026-12-03T13:22:15Z",
+          "publisherRef": "whisperbox_core-v1.3.2",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-whisperbox_core-module.lgx",
-          "size": 14776120,
-          "sha256": "e9787d0a0b1393e1298b6b4a704a49d1c10ba4b4dffae5b44039ee7fbef9048a",
-          "rootHash": "7a0cc5e4d4ccbc110f2754468e3a7481172609202ed2091b992e23e685f9b47a",
+          "size": 14872495,
+          "sha256": "03b0d12a32bbbc48bd2326cdf082ba1f990150cfcb3910a20e5caefbf34afa0a",
+          "rootHash": "75899115702af30913dc34275951bb453be70a676f4a56498ad9b91c6bff862d",
           "manifest": {
             "author": "",
             "category": "social",
@@ -1748,12 +1748,12 @@
             ],
             "description": "WhisperBox privacy-first forms core: append-only event log over one shared topic synced over Logos Delivery: through loam_core when it is installed (the Loam transport every Loam app shares), else delivery_module directly on the same wire (ADR 0021), secp256k1 identity + ECIES response sealing to form creators, HLC-ordered CRDT merge with creator-view decryption. Runs headless under logosctl and behind the whisperbox ui_qml view (Basecamp 0.3).",
             "hashes": {
-              "assets": "9bfb8828f6c3d3e2980e7d66d8eca3d099002c2d0164c17f11b9f4252446b98a",
-              "root": "7a0cc5e4d4ccbc110f2754468e3a7481172609202ed2091b992e23e685f9b47a",
-              "variants": "54c6273b715eb8d1e63cdb6d2d2601f5a6626de348f54af609991a06a17c9fff",
-              "variants/darwin-arm64": "00c6951b7d92cc6b4f147988165a26f7f3c1599596dad883e9fba4a4afa4f372",
-              "variants/linux-amd64": "a65157f82e7ed3234074507e644c104cf284245d55257e735609003c9455c6d8",
-              "variants/linux-arm64": "e5ebe52ec5742edca34e21343b8cfa4fb8282002a9190888702f14cb23c2e19d"
+              "assets": "d884f026b6c7c3ea0aa02bedbf9333d7d8a550cd445a9c636e7ccfbf44bed611",
+              "root": "75899115702af30913dc34275951bb453be70a676f4a56498ad9b91c6bff862d",
+              "variants": "9b8255d80e7eade6bb33f55457582b63c4b893b1306c68851f37c8d04c49b416",
+              "variants/darwin-arm64": "2e70978684367256edd6edbae5730482ff626fbe2b534e4455f64369d1aa5bbf",
+              "variants/linux-amd64": "bfbf3c6bbb7acd9cde0b19370d8dae1254423dae8f2defe62ed353cbba0893f2",
+              "variants/linux-arm64": "506a9c875ca5f60962c635f88fef1def0ea959a8ad56a247e928c2d919c0cbe5"
             },
             "icon": "",
             "main": {
@@ -1767,7 +1767,18 @@
               "loam_core"
             ],
             "type": "core",
-            "version": "1.1.6"
+            "version": "1.3.2"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
+            "linkedDids": [],
+            "signature": "Mr99KwICzuAxVZk4R7Of1R2JTSCZqrtCqFrXuTds83AT6R4ExNiNFdtH7wPbZCCbZcucEWZL9OUM+QfVWFyNDg==",
+            "signer": {
+              "name": "vpavlin",
+              "url": "https://vpavlin.xyz"
+            },
+            "version": 1
           }
         }
       ]
@@ -1776,12 +1787,12 @@
       "name": "whisperbox_respond",
       "versions": [
         {
-          "releasedAt": "2026-11-23T14:16:06Z",
-          "publisherRef": "whisperbox_respond-v1.1.6",
+          "releasedAt": "2026-12-03T13:22:15Z",
+          "publisherRef": "whisperbox_respond-v1.1.8",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-whisperbox_respond-module.lgx",
-          "size": 85575,
-          "sha256": "54b874f9dcbb68eda551aaeb5cafe4a1f43fabf23cf6a06566b1ada64011df15",
-          "rootHash": "b5da8ea9a5af3674999c95c7efb66ead2db6b49c4ac078131e9dcb9ba7b10af2",
+          "size": 86244,
+          "sha256": "7a5b801c159f91c16b53681160988bbfcaa76e6b762f6c013ca649f18cf2acac",
+          "rootHash": "8111300516066e66d274ccb884ea5c882293d2feb12184c8d3efb349899a0de4",
           "manifest": {
             "author": "",
             "category": "social",
@@ -1791,12 +1802,12 @@
             "description": "Answer one WhisperBox form, opened from a link or by another app (intent whisperbox.respond, with a link or a form file the app ships; the reply says whether an answer was sent). Answers are sealed end to end: only the form's creators can read them. Uses the whisperbox_core engine; making and managing forms is the WhisperBox studio.",
             "display_name": "WhisperBox - Answer a Form",
             "hashes": {
-              "assets": "5fe55aaed452f5fa3f5d2a751bd4c0b542b8baea04098c8002fd6dce449693cb",
-              "root": "b5da8ea9a5af3674999c95c7efb66ead2db6b49c4ac078131e9dcb9ba7b10af2",
-              "variants": "f8652ef74fdcaa2437a3ad8b05b448c06ce4e3a43c06bfef41e730e9e7ee6c48",
-              "variants/darwin-arm64": "f017d2681cd1ac7a95e3579ea116e4523ed5dc83bd1d81cd3c360766ecd5b957",
-              "variants/linux-amd64": "f017d2681cd1ac7a95e3579ea116e4523ed5dc83bd1d81cd3c360766ecd5b957",
-              "variants/linux-arm64": "f017d2681cd1ac7a95e3579ea116e4523ed5dc83bd1d81cd3c360766ecd5b957"
+              "assets": "1deb34bfc7efbfa10d6625ca23877ca4f0651ec522b0aa404543d692d6f307a2",
+              "root": "8111300516066e66d274ccb884ea5c882293d2feb12184c8d3efb349899a0de4",
+              "variants": "2e8ad415217801ef3bf82858f5ce83811f9d0f60327fb1c3aad3270e961f8e75",
+              "variants/darwin-arm64": "575513a41202280aa01dfe164e1663dbac3837eb5413e7a28b957f64c5fc44df",
+              "variants/linux-amd64": "575513a41202280aa01dfe164e1663dbac3837eb5413e7a28b957f64c5fc44df",
+              "variants/linux-arm64": "575513a41202280aa01dfe164e1663dbac3837eb5413e7a28b957f64c5fc44df"
             },
             "icon": "assets/icon.png",
             "main": {},
@@ -1808,8 +1819,19 @@
               }
             ],
             "type": "ui_qml",
-            "version": "1.1.6",
+            "version": "1.1.8",
             "view": "qml/Main.qml"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
+            "linkedDids": [],
+            "signature": "o4oRBEOtpSFJFNUsiJmnrorEgqi7RZiUfJwueHDGsxz9Rw1E4eDs9awjErxf/6vmDiBrIYcD0BpAqYX/KE/1CA==",
+            "signer": {
+              "name": "vpavlin",
+              "url": "https://vpavlin.xyz"
+            },
+            "version": 1
           }
         }
       ]
