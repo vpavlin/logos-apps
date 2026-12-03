@@ -26,7 +26,7 @@ Usage:
     # local fixtures / offline:
     gen_modules_page.py --index site/testdata/sample-index.json --offline --out /tmp/p.html
 """
-import argparse, base64, html, io, json, os, sys, tarfile, urllib.request
+import argparse, base64, html, io, json, os, re, sys, tarfile, urllib.request
 
 CATALOG_TITLE = "vpavlin's Logos"
 BASECAMP_REPO_URL = "https://apps.vpavlin.xyz/logos-repo.json"  # paste into Basecamp
@@ -196,8 +196,40 @@ def platforms_of(m):
     return sorted(set(plats), key=lambda p: (rank.get(p, 99), p))
 
 
+def _ver(s):
+    return tuple(int(x) for x in re.findall(r"\d+", s or "")[:3])
+
+
+def basecamp_min(index, overrides):
+    """{package: the oldest Basecamp its newest version installs on}, as far as we know it:
+    * built with manifest 0.6 or newer: Basecamp 0.3;
+    * signed AND with optional dependencies: 0.3.2. The downloader of 0.3.0/0.3.1 drops
+      `optional_dependencies` before it checks the signature and refuses the package;
+    * overrides.json `"basecamp": {"min": "0.4.0"}` raises it;
+    * and never less than what its required dependencies need."""
+    own, deps = {}, {}
+    for pkg in index.get("packages", []):
+        v = _latest(pkg)
+        if not v:
+            continue
+        m, name = v.get("manifest") or {}, pkg.get("name", "?")
+        need = ["0.3"] if _ver(m.get("manifestVersion")) >= (0, 6) else []
+        if v.get("signature") and m.get("optional_dependencies"):
+            need.append("0.3.2")
+        o = ((overrides.get(name) or {}).get("basecamp") or {}).get("min")
+        own[name] = max(need + ([o] if o else []), key=_ver, default="")
+        deps[name] = [dep_name(d) for d in (m.get("dependencies") or [])]
+
+    def walk(n, seen):
+        if n in seen or n not in own:
+            return ""
+        return max([own[n]] + [walk(d, seen | {n}) for d in deps[n]], key=_ver)
+    return {n: walk(n, frozenset()) for n in own}
+
+
 def build_module_cards(index, overrides, offline):
     cards = []
+    mins = basecamp_min(index, overrides)
     for pkg in index.get("packages", []):
         v = _latest(pkg)
         if not v:
@@ -220,12 +252,16 @@ def build_module_cards(index, overrides, offline):
             except Exception as e:
                 print(f"  ! module icon {name}: {e}", file=sys.stderr)
         signer = (v.get("signature") or {}).get("signer") or {}
+        t = (ov.get("basecamp") or {}).get("tested") or {}
         cards.append({
             "kind": "module", "key": name, "title": title,
             "desc": ov.get("blurb") or m.get("description") or "",
             "category": (ov.get("bucket") or m.get("category") or "Other").strip() or "Other",
             "version": m.get("version") or "", "deps": [dep_name(d) for d in (m.get("dependencies") or [])],
             "platforms": platforms_of(m),
+            "bc_min": mins.get(name, ""),
+            # {"tested": {"version": "0.8.2", "on": "0.4.0"}}: shown only while that version is the newest.
+            "bc_tested": t.get("on", "") if t.get("version") == m.get("version") else "",
             "signer": signer.get("name") or "", "signer_url": signer.get("url") or "",
             "signed": bool(v.get("signature")), "size": v.get("size", 0),
             "url": v.get("url", ""), "install": "lgpd",
@@ -316,6 +352,14 @@ def render_card(c):
         chips = "".join(f'<span class="plat" title="{e(PLATFORM_LABELS.get(p, (p, p))[1])}">{e(PLATFORM_LABELS.get(p, (p, p))[0])}</span>'
                         for p in c["platforms"])
         plats = f'<div class="plats">runs on {chips}</div>'
+    bc = ""
+    if c.get("bc_min") or c.get("bc_tested"):
+        parts = []
+        if c.get("bc_min"):
+            parts.append(f'<span class="plat" title="The oldest Basecamp this version installs on">{e(c["bc_min"])} or newer</span>')
+        if c.get("bc_tested"):
+            parts.append(f'<span class="plat" title="We installed and ran this version on it">tested on {e(c["bc_tested"])}</span>')
+        bc = f'<div class="plats">Basecamp {"".join(parts)}</div>'
     badge = ""
     if c["kind"] == "module" and c["signed"]:
         who = e(c["signer"] or "unknown")
@@ -355,6 +399,7 @@ def render_card(c):
           <p class="desc">{e(c['desc'])}</p>
           {deps}
           {plats}
+          {bc}
           {links_html}
           <div class="foot"><span class="meta">{meta}</span>{badge}{action}</div>
         </div>
@@ -418,7 +463,7 @@ def render_page(apps, modules, fdroid_repo_url, generated_at, bp=None):
     core_n = sum(1 for m in modules if m.get("is_core"))
     vis_n = len(modules) - core_n
     mods_sub = (f'{vis_n} Basecamp app' + ("s" if vis_n != 1 else "") +
-                " · install with lgpd or the package manager")
+                " · install with the package manager of Basecamp 0.3.2 or newer")
     # Toggle to reveal dependency/backend ("core") modules (hidden by default).
     core_toggle = (
         f'<label class="coretoggle"><input type="checkbox" id="coreToggle"/> '
@@ -427,7 +472,9 @@ def render_page(apps, modules, fdroid_repo_url, generated_at, bp=None):
     # install help (native <details>, no JS)
     mods_help = (
         '<details class="help"><summary>How to install</summary><ol>'
-        f'<li>Install <a href="{e(BASECAMP_INSTALL_URL)}">Basecamp</a>, the Logos desktop app.</li>'
+        f'<li>Install <a href="{e(BASECAMP_INSTALL_URL)}">Basecamp</a>, the Logos desktop app: '
+        '<b>0.3.2 or newer</b>, best the latest. Older versions refuse some of the signed packages '
+        '(&ldquo;signer does not match the catalog&rdquo;).</li>'
         f'<li>Open <b>Package Manager &rarr; Add repository</b> and paste '
         f'{copyable(BASECAMP_REPO_URL)}</li>'
         '<li>Pick a module from the catalog and click <b>Install</b>.</li>'

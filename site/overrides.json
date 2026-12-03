@@ -17,7 +17,13 @@
   },
   "loam_core": {
     "repo": "https://github.com/vpavlin/loam-basecamp",
-    "website": "https://vpavlin.github.io/loam/"
+    "website": "https://vpavlin.github.io/loam/",
+    "basecamp": {
+      "tested": {
+        "version": "0.8.2",
+        "on": "0.4.0"
+      }
+    }
   },
   "xyz.vpavlin.loam": {
     "repo": "https://github.com/vpavlin/logos-shared-delivery",
@@ -122,5 +128,29 @@
   },
   "drand_core": {
     "repo": "https://github.com/vpavlin/drand-relay"
+  },
+  "whisperbox": {
+    "basecamp": {
+      "tested": {
+        "version": "1.1.6",
+        "on": "0.4.0"
+      }
+    }
+  },
+  "whisperbox_core": {
+    "basecamp": {
+      "tested": {
+        "version": "1.3.2",
+        "on": "0.4.0"
+      }
+    }
+  },
+  "whisperbox_respond": {
+    "basecamp": {
+      "tested": {
+        "version": "1.1.8",
+        "on": "0.4.0"
+      }
+    }
   }
 }
