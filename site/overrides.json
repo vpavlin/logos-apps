@@ -116,5 +116,11 @@
   },
   "storage_gateway": {
     "repo": "https://github.com/vpavlin/logos-storage-gateway"
+  },
+  "drand": {
+    "repo": "https://github.com/vpavlin/drand-relay"
+  },
+  "drand_core": {
+    "repo": "https://github.com/vpavlin/drand-relay"
   }
 }
