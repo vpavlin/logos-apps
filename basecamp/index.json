@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-03T14:23:19Z",
+  "generatedAt": "2026-12-03T14:49:47Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -249,12 +249,12 @@
       "name": "drand",
       "versions": [
         {
-          "releasedAt": "2026-12-03T14:23:19Z",
-          "publisherRef": "drand-v0.3.2",
+          "releasedAt": "2026-12-03T14:49:47Z",
+          "publisherRef": "drand-v0.3.3",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-drand-module.lgx",
-          "size": 88426,
-          "sha256": "43d46de08b0510ee090ba8799d88d13a2c9ec2bde3326da7f6897429240241a3",
-          "rootHash": "916a468809d82b0255cda02575cfa5e731bf050d26684b6b8e2b71600a797512",
+          "size": 88574,
+          "sha256": "b9b362aa46c039d5ffbae923f47b620bcfdcefbebae71c3c45f1e54df0e7e194",
+          "rootHash": "8450b7ab5cfc9d436fd2ca4828418c60e8ab43ffcf83b9382280572737880b55",
           "manifest": {
             "author": "",
             "category": "network",
@@ -265,25 +265,25 @@
             "display_name": "drand",
             "hashes": {
               "assets": "749b4020fea16d09b0755df48de8e3f9b84aceded4fa9d40fadbcc7ad8815802",
-              "root": "916a468809d82b0255cda02575cfa5e731bf050d26684b6b8e2b71600a797512",
-              "variants": "42e8caac0223e2aa16a22f2c3b363e43dad3c520a830955334e93de86fce4ded",
-              "variants/darwin-arm64": "ea9d0746cc3cdf46ec48c681154f069acb8c8f8667f14aeaebb9243daa7deab0",
-              "variants/linux-amd64": "ea9d0746cc3cdf46ec48c681154f069acb8c8f8667f14aeaebb9243daa7deab0",
-              "variants/linux-arm64": "ea9d0746cc3cdf46ec48c681154f069acb8c8f8667f14aeaebb9243daa7deab0"
+              "root": "8450b7ab5cfc9d436fd2ca4828418c60e8ab43ffcf83b9382280572737880b55",
+              "variants": "65116bde9fbb207d8f7c95ff9fa2d28f4b0142c746ca2b94df986db34ffd2a59",
+              "variants/darwin-arm64": "914095e8b9660381d3dfc2a4966474c1e285e3d947f54a1704b74e40fbddecc6",
+              "variants/linux-amd64": "914095e8b9660381d3dfc2a4966474c1e285e3d947f54a1704b74e40fbddecc6",
+              "variants/linux-arm64": "914095e8b9660381d3dfc2a4966474c1e285e3d947f54a1704b74e40fbddecc6"
             },
             "icon": "assets/icon.png",
             "main": {},
             "manifestVersion": "0.6.0",
             "name": "drand",
             "type": "ui_qml",
-            "version": "0.3.2",
+            "version": "0.3.3",
             "view": "Main.qml"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "VjKt6w7Wcp17njefrF64MpEvKgiJ7r2SAThn6BfwCiKOEVM4RJM548aPZjoRyQx2O9ZZ6YKZb3IRi4onpXTcAQ==",
+            "signature": "Zn3ZKAZVWbtG6u3jqk2jD76Jjk3iLN8o3pTEvk6jtSTPdC/FPC/DxSLndJldYb0+/iFkvN6RMK9+2dk/72pDDw==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
@@ -297,12 +297,12 @@
       "name": "drand_core",
       "versions": [
         {
-          "releasedAt": "2026-12-03T14:23:19Z",
-          "publisherRef": "drand_core-v0.3.2",
+          "releasedAt": "2026-12-03T14:49:47Z",
+          "publisherRef": "drand_core-v0.3.3",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-drand_core-module.lgx",
-          "size": 13122350,
-          "sha256": "c26584d6d04f23486f663cf2fba1e6136df82a80d44bb4d98fe0bc7d6a09c33a",
-          "rootHash": "fe2b2497c3227e33f66ecff259090fa23e3ddb4db01caae33191c508ee6c4af9",
+          "size": 13123216,
+          "sha256": "fa42c5ad5e3292bd88343d67f928ee152c07162d121243466101f77120eb9069",
+          "rootHash": "cb3c8d673cebce320d3702d76a221f28782008989fce02a76b306d99aedc74e3",
           "manifest": {
             "author": "",
             "category": "network",
@@ -312,12 +312,12 @@
             "description": "drand quicknet randomness and timelock encryption on Logos Delivery: receives and BLS-verifies rounds on /drand/1/quicknet/json, can relay them, verify(round, sig), and seal/open tlock ciphertexts (compatible with drand tle).",
             "display_name": "drand Core",
             "hashes": {
-              "assets": "c9fb786473cfcda278c673616d26eceeca72ae4602b5bf055e81a7f939708345",
-              "root": "fe2b2497c3227e33f66ecff259090fa23e3ddb4db01caae33191c508ee6c4af9",
-              "variants": "57365291c71b6f09fd189de2f13bb235ec638b465b55b42bdf4c5301e2bf4c73",
-              "variants/darwin-arm64": "a75ce990cd029ca41311fb8f7f999b6bc2f63bb0a45e242b5e79266461621439",
-              "variants/linux-amd64": "6483bfdc9790a5b1990d8f8401aea183e76dcbc2932aba4e54ee0987ea0d4c32",
-              "variants/linux-arm64": "6423224829faf803b55d7653e04c4877b13f01daebe45e67615248bfdc25e167"
+              "assets": "51155a9138413ba24d4070d3c8d4d6621df64c94b4153bf493965f0ab6856dee",
+              "root": "cb3c8d673cebce320d3702d76a221f28782008989fce02a76b306d99aedc74e3",
+              "variants": "a635604be078956c80532665a66786945e1d7997f1dc0f08deca28bac8f01aff",
+              "variants/darwin-arm64": "6197b228139d64d874b1e4b7e964bccfc318c3ccc0166af006fb7e6ecd235d57",
+              "variants/linux-amd64": "06ff635c028c9037a61f1fb25d217264218e9702a8d2b6626bf8a7afe2f95f8f",
+              "variants/linux-arm64": "2f22893c009fba62c72d719c78f1c7bbfa25f208489d3835bb91e2b93ce58e0c"
             },
             "icon": "assets/icon.png",
             "main": {
@@ -331,13 +331,13 @@
               "rln_module"
             ],
             "type": "core",
-            "version": "0.3.2"
+            "version": "0.3.3"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "3e13bn/i4tEmxjx8bwzIxMiyOzPXvvxYH8ahj93vLiIt4OvKcmL6gGB7I1DdC4QBRr8B4Lhaew9lU/y7ivT+Aw==",
+            "signature": "WF9lfcHcAqoybmyRCdncjMQ9vqtniz8VqaKgdw6xJHftyLHbURFLi3A9V0kKE+szR64h8T0Qk4aIVLEcaYFUAw==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
