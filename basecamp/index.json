@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-03T13:22:15Z",
+  "generatedAt": "2026-12-03T14:04:56Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -241,6 +241,60 @@
             ],
             "type": "core",
             "version": "0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "drand_core",
+      "versions": [
+        {
+          "releasedAt": "2026-12-03T14:04:56Z",
+          "publisherRef": "drand_core-v0.3.1",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-drand_core-module.lgx",
+          "size": 13122131,
+          "sha256": "008c6450d1bf9eb031c22a77d802b44396dbc52cedddba103e2e306a9b94bbf1",
+          "rootHash": "57a652213d0522a541865920585a2ebbbd03203e0367589d66fcdbd0f129f88a",
+          "manifest": {
+            "author": "",
+            "category": "network",
+            "dependencies": [
+              "delivery_module"
+            ],
+            "description": "drand quicknet randomness and timelock encryption on Logos Delivery: receives and BLS-verifies rounds on /drand/1/quicknet/json, can relay them, verify(round, sig), and seal/open tlock ciphertexts (compatible with drand tle).",
+            "display_name": "drand Core",
+            "hashes": {
+              "assets": "465f3e7a7dd69c172961e615c1f0612cc0fea4e5239f73fe73f113d61d3cbe36",
+              "root": "57a652213d0522a541865920585a2ebbbd03203e0367589d66fcdbd0f129f88a",
+              "variants": "12e2308b029de262eb51ef97e9bb684b4f98e4aadd53b489a1ef5540023a55e5",
+              "variants/darwin-arm64": "261041750b2af71d73fd516c54abb872280a7ea8dda48691ab4f399632c05d3f",
+              "variants/linux-amd64": "54e601bf4303f15166e5cadef044424950980c21ee6893452178cf5d509da0c2",
+              "variants/linux-arm64": "218c6666f43d832da78562d0426a8adf10378bebbc540d9405dd8f47757fc2a7"
+            },
+            "icon": "assets/icon.png",
+            "main": {
+              "darwin-arm64": "drand_core_plugin.dylib",
+              "linux-amd64": "drand_core_plugin.so",
+              "linux-arm64": "drand_core_plugin.so"
+            },
+            "manifestVersion": "0.6.0",
+            "name": "drand_core",
+            "optional_dependencies": [
+              "rln_module"
+            ],
+            "type": "core",
+            "version": "0.3.1"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
+            "linkedDids": [],
+            "signature": "XmNWlT96nifR7qMU4ehUPph8WJ45uRjwxz63rnAAhRiLWvcXJM8VAQK1BLD6qVfoYgy9oYWud2GA592AjctNAQ==",
+            "signer": {
+              "name": "vpavlin",
+              "url": "https://vpavlin.xyz"
+            },
+            "version": 1
           }
         }
       ]
@@ -795,24 +849,24 @@
       "name": "loam_core",
       "versions": [
         {
-          "releasedAt": "2026-11-25T16:42:01Z",
-          "publisherRef": "loam_core-v0.7.5",
+          "releasedAt": "2026-12-03T14:04:56Z",
+          "publisherRef": "loam_core-v0.8.2",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-loam_core-module.lgx",
-          "size": 13216857,
-          "sha256": "f18bbfedf7a8d1eab757d2d7f65c78523143d95bfc45e4b3fa2379fe27369114",
-          "rootHash": "e23d711724b9ad1496b5e6abaaa54b72799c1d10edc2681f2f74dc3d27f84f38",
+          "size": 13339410,
+          "sha256": "a91d557e4c24f507335a816ad15845caa362498812ffc160c325aa7d43105a05",
+          "rootHash": "8ccc77dbf2303d378aa7df53671bb4d08b9b060ce134d0b99ee8035dc72bceab",
           "manifest": {
             "author": "",
             "category": "system",
             "dependencies": [],
             "description": "Loam transport facade: one stable, bearer-agnostic API over the Logos delivery node. Apps depend on loam_core and call start/join/sendSealed/received while loam_core fans out to every bearer and dedups. See ADR 0015.",
             "hashes": {
-              "assets": "b1c62f6dc7f1663311f82ae5253e136b27149db5c4982a40561cbd70a8917d1f",
-              "root": "e23d711724b9ad1496b5e6abaaa54b72799c1d10edc2681f2f74dc3d27f84f38",
-              "variants": "ae6fd73f5aaf37f845bfbc1ed72c7e122e904669b1893c985fadb7507ef0c44c",
-              "variants/darwin-arm64": "c345ccd61f8fb9df5bfa83acfc50a6b5aececf5b20d673be75bff4d253f7ef4e",
-              "variants/linux-amd64": "78a93064d67c82c19741f6d426b8f747ace52f5a4931e06d075790c22daffa3d",
-              "variants/linux-arm64": "f939d2a7babbfc510aab5571475ccd7da061f83bd622a641486865ec253e6a19"
+              "assets": "13df8bc25b3c6a3220b43aa9be73ae50d0a6ccd783299d6b47d8923f1db29bbf",
+              "root": "8ccc77dbf2303d378aa7df53671bb4d08b9b060ce134d0b99ee8035dc72bceab",
+              "variants": "1ac062f51675c30dcb7c980c7dc43d370db5a0434ea732a5173af764d5a96dd5",
+              "variants/darwin-arm64": "03516d0494255f6fea3e32c5a8a6999221ae73326963993be87c8ba859a8ea1c",
+              "variants/linux-amd64": "9d19014f27b306cb0996c917e81939b491bb8380e9abf76c01d00151108dd26d",
+              "variants/linux-arm64": "20fb8d447bbf2e0ca85399f79f25bf026f36ebaa5050e9d38788b467bb4cede1"
             },
             "icon": "",
             "main": {
@@ -825,10 +879,22 @@
             "optional_dependencies": [
               "keycard",
               "delivery_module",
-              "shrooms_mesh"
+              "shrooms_mesh",
+              "rln_module"
             ],
             "type": "core",
-            "version": "0.7.5"
+            "version": "0.8.2"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
+            "linkedDids": [],
+            "signature": "7VStTQTkJpxOk0RmH8qA+x5vubpVQwfD2eYf45RZ84ETx7XYPFKQXrY/CzGhEq/fYva5GOn/KdM54CnQ0DXGCw==",
+            "signer": {
+              "name": "vpavlin",
+              "url": "https://vpavlin.xyz"
+            },
+            "version": 1
           }
         }
       ]
@@ -1689,6 +1755,108 @@
             "name": "swamp_core",
             "type": "core",
             "version": "0.5.16"
+          }
+        }
+      ]
+    },
+    {
+      "name": "undergrowth",
+      "versions": [
+        {
+          "releasedAt": "2026-12-03T14:04:56Z",
+          "publisherRef": "undergrowth-v0.9.4",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-undergrowth-module.lgx",
+          "size": 217629,
+          "sha256": "677c355336f0c89656bcfa67dbe68455bb76e660902c7cb36542aa35d57897a4",
+          "rootHash": "95b0fd03b0c4760f2df7e0b264893f66a61cf723ce8934faacd7c7946955c1fd",
+          "manifest": {
+            "author": "",
+            "category": "game",
+            "dependencies": [
+              "undergrowth_core"
+            ],
+            "description": "Undergrowth: build a parallel society, break the Concord. A turn-based strategy game on Logos.",
+            "display_name": "Undergrowth",
+            "hashes": {
+              "assets": "b1836e019551ec41062a7cb3e2c3d1b79c77b0e01b8900d98d38bfa194b030c2",
+              "root": "95b0fd03b0c4760f2df7e0b264893f66a61cf723ce8934faacd7c7946955c1fd",
+              "variants": "bdd11a489497860422f63edf44b00437ae3b9f6557af9a3144b965d3f6ffc9ca",
+              "variants/darwin-arm64": "25bc32c9d24258f48dd961f9491d4646c1f0bdc995ff22d54c3c63210a71e4e1",
+              "variants/linux-amd64": "25bc32c9d24258f48dd961f9491d4646c1f0bdc995ff22d54c3c63210a71e4e1",
+              "variants/linux-arm64": "25bc32c9d24258f48dd961f9491d4646c1f0bdc995ff22d54c3c63210a71e4e1"
+            },
+            "icon": "assets/icon.png",
+            "main": {},
+            "manifestVersion": "0.7.0",
+            "name": "undergrowth",
+            "type": "ui_qml",
+            "version": "0.9.4",
+            "view": "Main.qml"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
+            "linkedDids": [],
+            "signature": "+MhrX10Nh0Sw1N6xz7cUy+9nXUKYbKLlVGpa87HR3qYCiF0cMDwOBXYz8lhNrh03ielSzYnq9CQ5wqMgDmUkDg==",
+            "signer": {
+              "name": "vpavlin",
+              "url": "https://vpavlin.xyz"
+            },
+            "version": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "undergrowth_core",
+      "versions": [
+        {
+          "releasedAt": "2026-12-03T14:04:56Z",
+          "publisherRef": "undergrowth_core-v0.9.4",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-undergrowth_core-module.lgx",
+          "size": 25236759,
+          "sha256": "bc6dc5b1ac09c794511b826fef000b16c39e6aac4a16af5fed79af3f8c2d73ec",
+          "rootHash": "84d27537fac88927a6bfc67e70990bb69a21d4e68e484021a0caa1e3dad0569b",
+          "manifest": {
+            "author": "",
+            "category": "game",
+            "dependencies": [
+              "loam_core",
+              "storage_module",
+              "delivery_module",
+              "drand_core"
+            ],
+            "description": "Undergrowth game core: the deterministic engine (every client folds the world itself), order checking and the daily recalculation. Every method takes and returns JSON.",
+            "display_name": "Undergrowth Core",
+            "hashes": {
+              "assets": "31cf22a72591339cb79a198e9f5528cdb4e78356e2cf94420dffe1bb446e5497",
+              "root": "84d27537fac88927a6bfc67e70990bb69a21d4e68e484021a0caa1e3dad0569b",
+              "variants": "52e868eef25c4f30e01d468ad4e693862b7e57830aaed36da9f217d03cef1b3b",
+              "variants/darwin-arm64": "4c56bb506cbf9ae83caf90895c91706456187aec7f0008fafe37f8c4ce4ba708",
+              "variants/linux-amd64": "9727d79682561a48fcb13dfb7c84f14a90dd8a7f919bb56733a396aab3867791",
+              "variants/linux-arm64": "ff066f7160f66c21812d6a6c338f2a8994f650d24b026a26e7a55f41299a763f"
+            },
+            "icon": "",
+            "main": {
+              "darwin-arm64": "undergrowth_core_plugin.dylib",
+              "linux-amd64": "undergrowth_core_plugin.so",
+              "linux-arm64": "undergrowth_core_plugin.so"
+            },
+            "manifestVersion": "0.7.0",
+            "name": "undergrowth_core",
+            "type": "core",
+            "version": "0.9.4"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
+            "linkedDids": [],
+            "signature": "KXtUAOFqeugr+fWBadTyjpVdQPXxMaF9yv1nPIsqy0VITLF7WAJrHI9HI1ZS4hyBOVeHOflKxNImXZFq6xRoAw==",
+            "signer": {
+              "name": "vpavlin",
+              "url": "https://vpavlin.xyz"
+            },
+            "version": 1
           }
         }
       ]
