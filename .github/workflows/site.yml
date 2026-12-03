@@ -58,6 +58,9 @@ jobs:
           mkdir -p dist
           cp -r fdroid dist/fdroid                       # the F-Droid repo (add-repo URL + APKs)
           [ -d basecamp ] && cp -r basecamp dist/basecamp || true
+          # The packages themselves stay out (0.6 GB): basecamp/index.json links to raw.githubusercontent.com.
+          # Pages allows 1 GB, and a deployment over 10 minutes is cancelled.
+          rm -f dist/basecamp/*.lgx
           [ -f fdroid-qr.png ] && cp fdroid-qr.png dist/ || true
           cp logos-repo.json dist/logos-repo.json        # Basecamp "Add repository" URL
           cp site/backpack-qr.png dist/backpack-qr.png   # Backpack "Add repo" QR (site/backpack.json)
