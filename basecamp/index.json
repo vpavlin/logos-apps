@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-03T14:04:56Z",
+  "generatedAt": "2026-12-03T14:23:19Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -246,15 +246,63 @@
       ]
     },
     {
+      "name": "drand",
+      "versions": [
+        {
+          "releasedAt": "2026-12-03T14:23:19Z",
+          "publisherRef": "drand-v0.3.2",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-drand-module.lgx",
+          "size": 88426,
+          "sha256": "43d46de08b0510ee090ba8799d88d13a2c9ec2bde3326da7f6897429240241a3",
+          "rootHash": "916a468809d82b0255cda02575cfa5e731bf050d26684b6b8e2b71600a797512",
+          "manifest": {
+            "author": "",
+            "category": "network",
+            "dependencies": [
+              "drand_core"
+            ],
+            "description": "drand public randomness and timelock rounds over Logos Delivery: latest verified round, relay switch, which round opens when, verify a round",
+            "display_name": "drand",
+            "hashes": {
+              "assets": "749b4020fea16d09b0755df48de8e3f9b84aceded4fa9d40fadbcc7ad8815802",
+              "root": "916a468809d82b0255cda02575cfa5e731bf050d26684b6b8e2b71600a797512",
+              "variants": "42e8caac0223e2aa16a22f2c3b363e43dad3c520a830955334e93de86fce4ded",
+              "variants/darwin-arm64": "ea9d0746cc3cdf46ec48c681154f069acb8c8f8667f14aeaebb9243daa7deab0",
+              "variants/linux-amd64": "ea9d0746cc3cdf46ec48c681154f069acb8c8f8667f14aeaebb9243daa7deab0",
+              "variants/linux-arm64": "ea9d0746cc3cdf46ec48c681154f069acb8c8f8667f14aeaebb9243daa7deab0"
+            },
+            "icon": "assets/icon.png",
+            "main": {},
+            "manifestVersion": "0.6.0",
+            "name": "drand",
+            "type": "ui_qml",
+            "version": "0.3.2",
+            "view": "Main.qml"
+          },
+          "signature": {
+            "algorithm": "ed25519",
+            "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
+            "linkedDids": [],
+            "signature": "VjKt6w7Wcp17njefrF64MpEvKgiJ7r2SAThn6BfwCiKOEVM4RJM548aPZjoRyQx2O9ZZ6YKZb3IRi4onpXTcAQ==",
+            "signer": {
+              "name": "vpavlin",
+              "url": "https://vpavlin.xyz"
+            },
+            "version": 1
+          }
+        }
+      ]
+    },
+    {
       "name": "drand_core",
       "versions": [
         {
-          "releasedAt": "2026-12-03T14:04:56Z",
-          "publisherRef": "drand_core-v0.3.1",
+          "releasedAt": "2026-12-03T14:23:19Z",
+          "publisherRef": "drand_core-v0.3.2",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-drand_core-module.lgx",
-          "size": 13122131,
-          "sha256": "008c6450d1bf9eb031c22a77d802b44396dbc52cedddba103e2e306a9b94bbf1",
-          "rootHash": "57a652213d0522a541865920585a2ebbbd03203e0367589d66fcdbd0f129f88a",
+          "size": 13122350,
+          "sha256": "c26584d6d04f23486f663cf2fba1e6136df82a80d44bb4d98fe0bc7d6a09c33a",
+          "rootHash": "fe2b2497c3227e33f66ecff259090fa23e3ddb4db01caae33191c508ee6c4af9",
           "manifest": {
             "author": "",
             "category": "network",
@@ -264,12 +312,12 @@
             "description": "drand quicknet randomness and timelock encryption on Logos Delivery: receives and BLS-verifies rounds on /drand/1/quicknet/json, can relay them, verify(round, sig), and seal/open tlock ciphertexts (compatible with drand tle).",
             "display_name": "drand Core",
             "hashes": {
-              "assets": "465f3e7a7dd69c172961e615c1f0612cc0fea4e5239f73fe73f113d61d3cbe36",
-              "root": "57a652213d0522a541865920585a2ebbbd03203e0367589d66fcdbd0f129f88a",
-              "variants": "12e2308b029de262eb51ef97e9bb684b4f98e4aadd53b489a1ef5540023a55e5",
-              "variants/darwin-arm64": "261041750b2af71d73fd516c54abb872280a7ea8dda48691ab4f399632c05d3f",
-              "variants/linux-amd64": "54e601bf4303f15166e5cadef044424950980c21ee6893452178cf5d509da0c2",
-              "variants/linux-arm64": "218c6666f43d832da78562d0426a8adf10378bebbc540d9405dd8f47757fc2a7"
+              "assets": "c9fb786473cfcda278c673616d26eceeca72ae4602b5bf055e81a7f939708345",
+              "root": "fe2b2497c3227e33f66ecff259090fa23e3ddb4db01caae33191c508ee6c4af9",
+              "variants": "57365291c71b6f09fd189de2f13bb235ec638b465b55b42bdf4c5301e2bf4c73",
+              "variants/darwin-arm64": "a75ce990cd029ca41311fb8f7f999b6bc2f63bb0a45e242b5e79266461621439",
+              "variants/linux-amd64": "6483bfdc9790a5b1990d8f8401aea183e76dcbc2932aba4e54ee0987ea0d4c32",
+              "variants/linux-arm64": "6423224829faf803b55d7653e04c4877b13f01daebe45e67615248bfdc25e167"
             },
             "icon": "assets/icon.png",
             "main": {
@@ -283,13 +331,13 @@
               "rln_module"
             ],
             "type": "core",
-            "version": "0.3.1"
+            "version": "0.3.2"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "XmNWlT96nifR7qMU4ehUPph8WJ45uRjwxz63rnAAhRiLWvcXJM8VAQK1BLD6qVfoYgy9oYWud2GA592AjctNAQ==",
+            "signature": "3e13bn/i4tEmxjx8bwzIxMiyOzPXvvxYH8ahj93vLiIt4OvKcmL6gGB7I1DdC4QBRr8B4Lhaew9lU/y7ivT+Aw==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
