@@ -206,46 +206,6 @@
       ]
     },
     {
-      "name": "delivery_module",
-      "versions": [
-        {
-          "releasedAt": "2026-10-07T08:05:07Z",
-          "publisherRef": "delivery_module-v0.3.0",
-          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-delivery_module-module.lgx",
-          "size": 47962971,
-          "sha256": "4f187787c854a778d978769c1a4d593f1b973da04aeb6bd8e299864e38918f12",
-          "rootHash": "09c5ba337a901d9620d6713cf926307a2735138907b0bcb5e9d13beee296f6f1",
-          "manifest": {
-            "author": "Logos Core Team",
-            "category": "protocol",
-            "dependencies": [],
-            "description": "Logos Delivery Module - High-level message-delivery API",
-            "display_name": "Delivery Module",
-            "hashes": {
-              "assets": "a3602a1565db855547034e5348661ea2f73dd7391768e270a63542bb6ec046bc",
-              "root": "09c5ba337a901d9620d6713cf926307a2735138907b0bcb5e9d13beee296f6f1",
-              "variants": "e65b831be472ee04fa4fb83df0c0ba7de8a94f7c3214eb1ac9518dee574cf93d",
-              "variants/linux-amd64": "6f0d5cb3ba9fdcc327d795432497535f1f0cdd79bf0e9a148d446ccbfe68a9f3",
-              "variants/linux-arm64": "04ea3c4bb4759c1e7596ff5d27ed0de033ffacf94289ce6141bd7c5afce9d0b4"
-            },
-            "icon": "",
-            "main": {
-              "linux-amd64": "delivery_module_plugin.so",
-              "linux-arm64": "delivery_module_plugin.so"
-            },
-            "manifestVersion": "0.6.0",
-            "name": "delivery_module",
-            "optional_dependencies": [
-              "libp2p_module",
-              "liblogos_rln_module"
-            ],
-            "type": "core",
-            "version": "0.3.0"
-          }
-        }
-      ]
-    },
-    {
       "name": "drand",
       "versions": [
         {
