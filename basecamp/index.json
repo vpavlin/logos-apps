@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-04T19:15:20Z",
+  "generatedAt": "2026-12-04T19:52:36Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -857,24 +857,24 @@
       "name": "loam_core",
       "versions": [
         {
-          "releasedAt": "2026-12-04T19:15:20Z",
-          "publisherRef": "loam_core-v0.8.6",
+          "releasedAt": "2026-12-04T19:52:36Z",
+          "publisherRef": "loam_core-v0.9.0",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-loam_core-module.lgx",
-          "size": 13371283,
-          "sha256": "e1c67a4bd9648f0ba29683aef6a72db613b829390aab6d4f4ce08f5bdd04467c",
-          "rootHash": "22f6ab21ecbc93b3ac07756021215b0983d5f7b0f3f95d4177e1c232891faaab",
+          "size": 13445185,
+          "sha256": "5c2cc5eba70fb5eff40e333e8e7d0d421fd3c8d680c8395a01a09e367adfcf5a",
+          "rootHash": "ed7f594f34315cf67d47cb002cfeba3ce5ff5445f737ee7c82029826ce5bc7f6",
           "manifest": {
             "author": "",
             "category": "system",
             "dependencies": [],
             "description": "Loam transport facade: one stable, bearer-agnostic API over the Logos delivery node. Apps depend on loam_core and call start/join/sendSealed/received while loam_core fans out to every bearer and dedups. See ADR 0015.",
             "hashes": {
-              "assets": "dbd67dce8f33c3b129d8a7cf25e05654a7edc36905200aa35bd324e3c6a1cf92",
-              "root": "22f6ab21ecbc93b3ac07756021215b0983d5f7b0f3f95d4177e1c232891faaab",
-              "variants": "365a04c94a3db3d6961764d0fe7c7e49e4f8b11c297bc90ee1a55613a177911d",
-              "variants/darwin-arm64": "98ac72302846a4d6b694c3ed75f6f36c12a80263c3bd58657ba647802aaa4b1b",
-              "variants/linux-amd64": "b151e0c56ca38ed05929d1ba9e3dc887449eaba2f16e35c56437f8b5137b51ac",
-              "variants/linux-arm64": "58358e891e362a3a687c7e13cf7f88f29c02e9f9dec4380fbc01c5ec549b03a5"
+              "assets": "142bf681f2a189c33be14b055d4dea22e1ecb9012039564ea08acc6951f100e4",
+              "root": "ed7f594f34315cf67d47cb002cfeba3ce5ff5445f737ee7c82029826ce5bc7f6",
+              "variants": "e10c639a2b4c20f41c26c7337632b2164537e505e15e8add00d093491683df1c",
+              "variants/darwin-arm64": "de2e4f2d97276afb1409d36aef6b5cdc811bdccfefbfdaa4111b8fd1982704f0",
+              "variants/linux-amd64": "99216d622990cde5bad86c43140c35bd6b1c525cc8d68a2c2a98d6abb70127b9",
+              "variants/linux-arm64": "afed5383e7801814f554b7ffdaadb5f84da18e7c4cb4c1cc2c5029b08d9c1352"
             },
             "icon": "",
             "main": {
@@ -888,16 +888,17 @@
               "keycard",
               "delivery_module",
               "shrooms_mesh",
-              "rln_module"
+              "rln_module",
+              "membership_allocation_client_module"
             ],
             "type": "core",
-            "version": "0.8.6"
+            "version": "0.9.0"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "EiLzylAHPU5nRhQLKCpwOePqCDkpTaltlttXD7a+kuDH88FLolpuaZP+UbFXgfuGqkiVLz7CMfnFPXSQ0jMIDQ==",
+            "signature": "Ij5hNc9R05+wxLZS/O+6ogUZTH48GS7INZrMX8MzHbyLmuyvBL73Mt8w+uLlnF32tp7NWhQNVoDfPp1zNperAw==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
