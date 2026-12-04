@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-03T14:49:47Z",
+  "generatedAt": "2026-12-04T19:15:20Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -209,12 +209,12 @@
       "name": "drand",
       "versions": [
         {
-          "releasedAt": "2026-12-03T14:49:47Z",
-          "publisherRef": "drand-v0.3.3",
+          "releasedAt": "2026-12-04T19:15:20Z",
+          "publisherRef": "drand-v0.3.4",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-drand-module.lgx",
-          "size": 88574,
-          "sha256": "b9b362aa46c039d5ffbae923f47b620bcfdcefbebae71c3c45f1e54df0e7e194",
-          "rootHash": "8450b7ab5cfc9d436fd2ca4828418c60e8ab43ffcf83b9382280572737880b55",
+          "size": 88567,
+          "sha256": "49bdef921e741fb68a92fc02e224c6f6212e4d382236b332d7c10927d2bf44e4",
+          "rootHash": "bc76511522ced37661a2ba4b29b8ab1d5c2624ffa63e85e656b73019f061ad76",
           "manifest": {
             "author": "",
             "category": "network",
@@ -225,25 +225,25 @@
             "display_name": "drand",
             "hashes": {
               "assets": "749b4020fea16d09b0755df48de8e3f9b84aceded4fa9d40fadbcc7ad8815802",
-              "root": "8450b7ab5cfc9d436fd2ca4828418c60e8ab43ffcf83b9382280572737880b55",
-              "variants": "65116bde9fbb207d8f7c95ff9fa2d28f4b0142c746ca2b94df986db34ffd2a59",
-              "variants/darwin-arm64": "914095e8b9660381d3dfc2a4966474c1e285e3d947f54a1704b74e40fbddecc6",
-              "variants/linux-amd64": "914095e8b9660381d3dfc2a4966474c1e285e3d947f54a1704b74e40fbddecc6",
-              "variants/linux-arm64": "914095e8b9660381d3dfc2a4966474c1e285e3d947f54a1704b74e40fbddecc6"
+              "root": "bc76511522ced37661a2ba4b29b8ab1d5c2624ffa63e85e656b73019f061ad76",
+              "variants": "3d0d754215fd53278be4bfd466a2124b138dc5f938a57a9bef394ffed5cfe55d",
+              "variants/darwin-arm64": "d6fdaafdf350554301aeef3ca4e1af1472ec3f0ed0debc483b4e4d42bc7f4de2",
+              "variants/linux-amd64": "d6fdaafdf350554301aeef3ca4e1af1472ec3f0ed0debc483b4e4d42bc7f4de2",
+              "variants/linux-arm64": "d6fdaafdf350554301aeef3ca4e1af1472ec3f0ed0debc483b4e4d42bc7f4de2"
             },
             "icon": "assets/icon.png",
             "main": {},
             "manifestVersion": "0.6.0",
             "name": "drand",
             "type": "ui_qml",
-            "version": "0.3.3",
+            "version": "0.3.4",
             "view": "Main.qml"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "Zn3ZKAZVWbtG6u3jqk2jD76Jjk3iLN8o3pTEvk6jtSTPdC/FPC/DxSLndJldYb0+/iFkvN6RMK9+2dk/72pDDw==",
+            "signature": "h+BPE0gFQ0IJSL/yE69VkVyBj7u2nkL4p3cPXaSpK0j1rK+r0odY63W0MX1iLWTqnJx4o7ktI0X/MpM/PSjpAw==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
@@ -257,12 +257,12 @@
       "name": "drand_core",
       "versions": [
         {
-          "releasedAt": "2026-12-03T14:49:47Z",
-          "publisherRef": "drand_core-v0.3.3",
+          "releasedAt": "2026-12-04T19:15:20Z",
+          "publisherRef": "drand_core-v0.3.4",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-drand_core-module.lgx",
-          "size": 13123216,
-          "sha256": "fa42c5ad5e3292bd88343d67f928ee152c07162d121243466101f77120eb9069",
-          "rootHash": "cb3c8d673cebce320d3702d76a221f28782008989fce02a76b306d99aedc74e3",
+          "size": 13127458,
+          "sha256": "5efb114b7a78a705053459659825400638fbecb858e803b491076ae0aa0afb8c",
+          "rootHash": "8127838416ed02f64de2e1a5e12fcc70698b5df95b695c481bc0d87166b496ed",
           "manifest": {
             "author": "",
             "category": "network",
@@ -272,12 +272,12 @@
             "description": "drand quicknet randomness and timelock encryption on Logos Delivery: receives and BLS-verifies rounds on /drand/1/quicknet/json, can relay them, verify(round, sig), and seal/open tlock ciphertexts (compatible with drand tle).",
             "display_name": "drand Core",
             "hashes": {
-              "assets": "51155a9138413ba24d4070d3c8d4d6621df64c94b4153bf493965f0ab6856dee",
-              "root": "cb3c8d673cebce320d3702d76a221f28782008989fce02a76b306d99aedc74e3",
-              "variants": "a635604be078956c80532665a66786945e1d7997f1dc0f08deca28bac8f01aff",
-              "variants/darwin-arm64": "6197b228139d64d874b1e4b7e964bccfc318c3ccc0166af006fb7e6ecd235d57",
-              "variants/linux-amd64": "06ff635c028c9037a61f1fb25d217264218e9702a8d2b6626bf8a7afe2f95f8f",
-              "variants/linux-arm64": "2f22893c009fba62c72d719c78f1c7bbfa25f208489d3835bb91e2b93ce58e0c"
+              "assets": "d1a41a2e7e4e213343658a2777b5d286f84b4d18b75219ff0c345074a7652467",
+              "root": "8127838416ed02f64de2e1a5e12fcc70698b5df95b695c481bc0d87166b496ed",
+              "variants": "e2eb39a4eb5bb935e83f3b34c6d08c191a276eb44bc4df79ab917d745c7bdeab",
+              "variants/darwin-arm64": "407d18aef63a379ede9fc274d842a412ff5d6d3642dc017fdd34ef7e3eb6833d",
+              "variants/linux-amd64": "1df524be4ed087e2d770a435f754f6e840747b9a1f1505b0fc6a4c5da31439de",
+              "variants/linux-arm64": "e8ed874311eebc4072b577cba47875dc173afbc989fbb589228b9dcdb5946fb4"
             },
             "icon": "assets/icon.png",
             "main": {
@@ -291,13 +291,13 @@
               "rln_module"
             ],
             "type": "core",
-            "version": "0.3.3"
+            "version": "0.3.4"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "WF9lfcHcAqoybmyRCdncjMQ9vqtniz8VqaKgdw6xJHftyLHbURFLi3A9V0kKE+szR64h8T0Qk4aIVLEcaYFUAw==",
+            "signature": "Qcir3E/QJz5iNz7FSKHyfuk/zr4cX89ASoyK21UAywfS1GXnk8hki5uFo5Iq8wfqttK1TVEVwjhMw7o8RLt4AQ==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
@@ -857,24 +857,24 @@
       "name": "loam_core",
       "versions": [
         {
-          "releasedAt": "2026-12-03T14:04:56Z",
-          "publisherRef": "loam_core-v0.8.2",
+          "releasedAt": "2026-12-04T19:15:20Z",
+          "publisherRef": "loam_core-v0.8.6",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-loam_core-module.lgx",
-          "size": 13339410,
-          "sha256": "a91d557e4c24f507335a816ad15845caa362498812ffc160c325aa7d43105a05",
-          "rootHash": "8ccc77dbf2303d378aa7df53671bb4d08b9b060ce134d0b99ee8035dc72bceab",
+          "size": 13371283,
+          "sha256": "e1c67a4bd9648f0ba29683aef6a72db613b829390aab6d4f4ce08f5bdd04467c",
+          "rootHash": "22f6ab21ecbc93b3ac07756021215b0983d5f7b0f3f95d4177e1c232891faaab",
           "manifest": {
             "author": "",
             "category": "system",
             "dependencies": [],
             "description": "Loam transport facade: one stable, bearer-agnostic API over the Logos delivery node. Apps depend on loam_core and call start/join/sendSealed/received while loam_core fans out to every bearer and dedups. See ADR 0015.",
             "hashes": {
-              "assets": "13df8bc25b3c6a3220b43aa9be73ae50d0a6ccd783299d6b47d8923f1db29bbf",
-              "root": "8ccc77dbf2303d378aa7df53671bb4d08b9b060ce134d0b99ee8035dc72bceab",
-              "variants": "1ac062f51675c30dcb7c980c7dc43d370db5a0434ea732a5173af764d5a96dd5",
-              "variants/darwin-arm64": "03516d0494255f6fea3e32c5a8a6999221ae73326963993be87c8ba859a8ea1c",
-              "variants/linux-amd64": "9d19014f27b306cb0996c917e81939b491bb8380e9abf76c01d00151108dd26d",
-              "variants/linux-arm64": "20fb8d447bbf2e0ca85399f79f25bf026f36ebaa5050e9d38788b467bb4cede1"
+              "assets": "dbd67dce8f33c3b129d8a7cf25e05654a7edc36905200aa35bd324e3c6a1cf92",
+              "root": "22f6ab21ecbc93b3ac07756021215b0983d5f7b0f3f95d4177e1c232891faaab",
+              "variants": "365a04c94a3db3d6961764d0fe7c7e49e4f8b11c297bc90ee1a55613a177911d",
+              "variants/darwin-arm64": "98ac72302846a4d6b694c3ed75f6f36c12a80263c3bd58657ba647802aaa4b1b",
+              "variants/linux-amd64": "b151e0c56ca38ed05929d1ba9e3dc887449eaba2f16e35c56437f8b5137b51ac",
+              "variants/linux-arm64": "58358e891e362a3a687c7e13cf7f88f29c02e9f9dec4380fbc01c5ec549b03a5"
             },
             "icon": "",
             "main": {
@@ -891,13 +891,13 @@
               "rln_module"
             ],
             "type": "core",
-            "version": "0.8.2"
+            "version": "0.8.6"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "7VStTQTkJpxOk0RmH8qA+x5vubpVQwfD2eYf45RZ84ETx7XYPFKQXrY/CzGhEq/fYva5GOn/KdM54CnQ0DXGCw==",
+            "signature": "EiLzylAHPU5nRhQLKCpwOePqCDkpTaltlttXD7a+kuDH88FLolpuaZP+UbFXgfuGqkiVLz7CMfnFPXSQ0jMIDQ==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
@@ -1771,12 +1771,12 @@
       "name": "undergrowth",
       "versions": [
         {
-          "releasedAt": "2026-12-03T14:04:56Z",
-          "publisherRef": "undergrowth-v0.9.4",
+          "releasedAt": "2026-12-04T19:15:20Z",
+          "publisherRef": "undergrowth-v0.9.5",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-undergrowth-module.lgx",
-          "size": 217629,
-          "sha256": "677c355336f0c89656bcfa67dbe68455bb76e660902c7cb36542aa35d57897a4",
-          "rootHash": "95b0fd03b0c4760f2df7e0b264893f66a61cf723ce8934faacd7c7946955c1fd",
+          "size": 231828,
+          "sha256": "9c2f27a28ece023a0e4f1b3c050db8f69b84ac9b3ed7fe7009bd330229b954ca",
+          "rootHash": "7514fd86fd4a16e660755e926a7088d534857dbd59ca8a7efcc50eaeb13b8716",
           "manifest": {
             "author": "",
             "category": "game",
@@ -1786,26 +1786,26 @@
             "description": "Undergrowth: build a parallel society, break the Concord. A turn-based strategy game on Logos.",
             "display_name": "Undergrowth",
             "hashes": {
-              "assets": "b1836e019551ec41062a7cb3e2c3d1b79c77b0e01b8900d98d38bfa194b030c2",
-              "root": "95b0fd03b0c4760f2df7e0b264893f66a61cf723ce8934faacd7c7946955c1fd",
-              "variants": "bdd11a489497860422f63edf44b00437ae3b9f6557af9a3144b965d3f6ffc9ca",
-              "variants/darwin-arm64": "25bc32c9d24258f48dd961f9491d4646c1f0bdc995ff22d54c3c63210a71e4e1",
-              "variants/linux-amd64": "25bc32c9d24258f48dd961f9491d4646c1f0bdc995ff22d54c3c63210a71e4e1",
-              "variants/linux-arm64": "25bc32c9d24258f48dd961f9491d4646c1f0bdc995ff22d54c3c63210a71e4e1"
+              "assets": "541d9c30393e7032d4130979edb7d3548a78f2ea3f80546e6b066756ab7d0da0",
+              "root": "7514fd86fd4a16e660755e926a7088d534857dbd59ca8a7efcc50eaeb13b8716",
+              "variants": "0f144c3b3c2338390d3a9b193a87f9bdf421428dca9bb720a3972601c6938eb0",
+              "variants/darwin-arm64": "5fc053c138a5049b61024b67a4b820cacba0a56410ea4046c8ae74ff41c109cd",
+              "variants/linux-amd64": "5fc053c138a5049b61024b67a4b820cacba0a56410ea4046c8ae74ff41c109cd",
+              "variants/linux-arm64": "5fc053c138a5049b61024b67a4b820cacba0a56410ea4046c8ae74ff41c109cd"
             },
             "icon": "assets/icon.png",
             "main": {},
             "manifestVersion": "0.7.0",
             "name": "undergrowth",
             "type": "ui_qml",
-            "version": "0.9.4",
+            "version": "0.9.5",
             "view": "Main.qml"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "+MhrX10Nh0Sw1N6xz7cUy+9nXUKYbKLlVGpa87HR3qYCiF0cMDwOBXYz8lhNrh03ielSzYnq9CQ5wqMgDmUkDg==",
+            "signature": "IjCdPRxreoDxcHZgu4GN6qtyiNt0ti6ZFj9y3ROlP1nyJP/Nz5HDlgqmNDcd8n5Aw56ccHJeksJUgjR/9VRHDg==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
@@ -1819,12 +1819,12 @@
       "name": "undergrowth_core",
       "versions": [
         {
-          "releasedAt": "2026-12-03T14:04:56Z",
-          "publisherRef": "undergrowth_core-v0.9.4",
+          "releasedAt": "2026-12-04T19:15:20Z",
+          "publisherRef": "undergrowth_core-v0.9.5",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-undergrowth_core-module.lgx",
-          "size": 25236759,
-          "sha256": "bc6dc5b1ac09c794511b826fef000b16c39e6aac4a16af5fed79af3f8c2d73ec",
-          "rootHash": "84d27537fac88927a6bfc67e70990bb69a21d4e68e484021a0caa1e3dad0569b",
+          "size": 25246141,
+          "sha256": "c6273a847a794aa19a0a5a6db15d283a3623a0709b32a971ed6695e949051b2d",
+          "rootHash": "b2dd7589de2832a8c0fe11d2083f25fca767011ff1d27f14c0927bc4db25e368",
           "manifest": {
             "author": "",
             "category": "game",
@@ -1837,12 +1837,12 @@
             "description": "Undergrowth game core: the deterministic engine (every client folds the world itself), order checking and the daily recalculation. Every method takes and returns JSON.",
             "display_name": "Undergrowth Core",
             "hashes": {
-              "assets": "31cf22a72591339cb79a198e9f5528cdb4e78356e2cf94420dffe1bb446e5497",
-              "root": "84d27537fac88927a6bfc67e70990bb69a21d4e68e484021a0caa1e3dad0569b",
-              "variants": "52e868eef25c4f30e01d468ad4e693862b7e57830aaed36da9f217d03cef1b3b",
-              "variants/darwin-arm64": "4c56bb506cbf9ae83caf90895c91706456187aec7f0008fafe37f8c4ce4ba708",
-              "variants/linux-amd64": "9727d79682561a48fcb13dfb7c84f14a90dd8a7f919bb56733a396aab3867791",
-              "variants/linux-arm64": "ff066f7160f66c21812d6a6c338f2a8994f650d24b026a26e7a55f41299a763f"
+              "assets": "b96a258a63c038dee7c6522f0f0bb00e89eaea41a302817218a97b52c2e42e6c",
+              "root": "b2dd7589de2832a8c0fe11d2083f25fca767011ff1d27f14c0927bc4db25e368",
+              "variants": "fdfd44e8472315c087efc4af38cd26429045e48f9bcfc9626c46bd850aa2d7af",
+              "variants/darwin-arm64": "f5232fe1110cd6cd55060b6658406c4805e0b114007db685545c2d336c891bea",
+              "variants/linux-amd64": "f764cdb266f4ee3810bfd5fd7bfa964953089685c16dc7a566491b480f3683db",
+              "variants/linux-arm64": "a7e5a3c90c30caab17b6b2bfedf267626aaa852cbfbd2495175873041bb5ea87"
             },
             "icon": "",
             "main": {
@@ -1853,13 +1853,13 @@
             "manifestVersion": "0.7.0",
             "name": "undergrowth_core",
             "type": "core",
-            "version": "0.9.4"
+            "version": "0.9.5"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "KXtUAOFqeugr+fWBadTyjpVdQPXxMaF9yv1nPIsqy0VITLF7WAJrHI9HI1ZS4hyBOVeHOflKxNImXZFq6xRoAw==",
+            "signature": "z91YF4feVX9uhKfj3jXlMFOub6eQJNZc2xvxBcj4yYHdRHGcmK4hSODjEIQ7nj1rRxEvF92N6wzuK0J85AaXBQ==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
