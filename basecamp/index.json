@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-07T20:13:55Z",
+  "generatedAt": "2026-12-08T08:12:33Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -1772,12 +1772,12 @@
       "name": "undergrowth",
       "versions": [
         {
-          "releasedAt": "2026-12-07T20:13:55Z",
-          "publisherRef": "undergrowth-v0.9.9",
+          "releasedAt": "2026-12-08T08:12:33Z",
+          "publisherRef": "undergrowth-v0.9.10",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-undergrowth-module.lgx",
-          "size": 252787,
-          "sha256": "f888adf82d10222316c54e9a7ab1e526819fff048cbce082a39b934c3bec34f6",
-          "rootHash": "421eb3e7a89ad933f68ee05ed267f25e40061ae0c577515530edd37d81b9679d",
+          "size": 254131,
+          "sha256": "38546f920a83f974c1472d3f7af20e074f4e4820a03a2d1deb558085427559ed",
+          "rootHash": "8fc44e3ed68935fdff5f33f57bc31402c84fcbb440301000d5c017c2ff5292a0",
           "manifest": {
             "author": "",
             "category": "game",
@@ -1788,25 +1788,25 @@
             "display_name": "Undergrowth",
             "hashes": {
               "assets": "2587babb81e2dff60962191d311eb35b07b408230d307b019df10f4155c785fc",
-              "root": "421eb3e7a89ad933f68ee05ed267f25e40061ae0c577515530edd37d81b9679d",
-              "variants": "1f84b635c7f4a7c5a7a350e43d673e7736adce2a2f13f02bd26f11a538c7e28a",
-              "variants/darwin-arm64": "571324fd89a6796b172b10cb50bece1aa6d1b5a32d4e1f82f666a772f8f3b738",
-              "variants/linux-amd64": "571324fd89a6796b172b10cb50bece1aa6d1b5a32d4e1f82f666a772f8f3b738",
-              "variants/linux-arm64": "571324fd89a6796b172b10cb50bece1aa6d1b5a32d4e1f82f666a772f8f3b738"
+              "root": "8fc44e3ed68935fdff5f33f57bc31402c84fcbb440301000d5c017c2ff5292a0",
+              "variants": "287f6e03a26a1badc847ac506fa8bc33c92e9f515c6cd7d411c62ced84913ea1",
+              "variants/darwin-arm64": "0778cb864263d006f227b7ac9750e1439e396b1d6035fc0bde8e4284c95756c5",
+              "variants/linux-amd64": "0778cb864263d006f227b7ac9750e1439e396b1d6035fc0bde8e4284c95756c5",
+              "variants/linux-arm64": "0778cb864263d006f227b7ac9750e1439e396b1d6035fc0bde8e4284c95756c5"
             },
             "icon": "assets/icon.png",
             "main": {},
             "manifestVersion": "0.7.0",
             "name": "undergrowth",
             "type": "ui_qml",
-            "version": "0.9.9",
+            "version": "0.9.10",
             "view": "Main.qml"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "30OK8yFeWJQO6U6nileECQo920IgmYpMCOEJqxKqpzOytz9GTWSm/Ozg03BDnjhSTgc/WMw9VtvYd6uJU98FDA==",
+            "signature": "7yVDEzXZ3xXSoXKtJiiBhvY/2YV5Z3258x2dtCepfa/W4NmsfSOTTO43fKq+iDT1Snssr4B7aAEjXcjypMlkAg==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
