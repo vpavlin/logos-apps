@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-08T08:12:33Z",
+  "generatedAt": "2026-12-09T10:28:02Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -1772,12 +1772,12 @@
       "name": "undergrowth",
       "versions": [
         {
-          "releasedAt": "2026-12-08T08:12:33Z",
-          "publisherRef": "undergrowth-v0.9.10",
+          "releasedAt": "2026-12-09T10:28:02Z",
+          "publisherRef": "undergrowth-v0.9.15",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-undergrowth-module.lgx",
-          "size": 254131,
-          "sha256": "38546f920a83f974c1472d3f7af20e074f4e4820a03a2d1deb558085427559ed",
-          "rootHash": "8fc44e3ed68935fdff5f33f57bc31402c84fcbb440301000d5c017c2ff5292a0",
+          "size": 267149,
+          "sha256": "efa620a50c79772def03328c93ca52053729c94e62ad4214513719f868051a6e",
+          "rootHash": "39025c6ccf1a8dcb764c4ba3eba1d7f68e85c1ff21125fce3ec03c9ae6f5ebc0",
           "manifest": {
             "author": "",
             "category": "game",
@@ -1787,26 +1787,26 @@
             "description": "Undergrowth: build a parallel society, break the Concord. A turn-based strategy game on Logos.",
             "display_name": "Undergrowth",
             "hashes": {
-              "assets": "2587babb81e2dff60962191d311eb35b07b408230d307b019df10f4155c785fc",
-              "root": "8fc44e3ed68935fdff5f33f57bc31402c84fcbb440301000d5c017c2ff5292a0",
-              "variants": "287f6e03a26a1badc847ac506fa8bc33c92e9f515c6cd7d411c62ced84913ea1",
-              "variants/darwin-arm64": "0778cb864263d006f227b7ac9750e1439e396b1d6035fc0bde8e4284c95756c5",
-              "variants/linux-amd64": "0778cb864263d006f227b7ac9750e1439e396b1d6035fc0bde8e4284c95756c5",
-              "variants/linux-arm64": "0778cb864263d006f227b7ac9750e1439e396b1d6035fc0bde8e4284c95756c5"
+              "assets": "f606c87042ca39a1c20778e1346fd1c6e70c3bedc8484b7ba7f58ba9da400f07",
+              "root": "39025c6ccf1a8dcb764c4ba3eba1d7f68e85c1ff21125fce3ec03c9ae6f5ebc0",
+              "variants": "f06ff6c6cf9a1959d9cefac68ce439f012f00cf2daa2e89123aac181a854bfcb",
+              "variants/darwin-arm64": "fc5e2b308904a3b0ae61f6cae440ae38a1315307ce4c7b780125d41426afbd47",
+              "variants/linux-amd64": "fc5e2b308904a3b0ae61f6cae440ae38a1315307ce4c7b780125d41426afbd47",
+              "variants/linux-arm64": "fc5e2b308904a3b0ae61f6cae440ae38a1315307ce4c7b780125d41426afbd47"
             },
             "icon": "assets/icon.png",
             "main": {},
             "manifestVersion": "0.7.0",
             "name": "undergrowth",
             "type": "ui_qml",
-            "version": "0.9.10",
+            "version": "0.9.15",
             "view": "Main.qml"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "7yVDEzXZ3xXSoXKtJiiBhvY/2YV5Z3258x2dtCepfa/W4NmsfSOTTO43fKq+iDT1Snssr4B7aAEjXcjypMlkAg==",
+            "signature": "NsQVUeGFMRLvrhCsCn/o//C71+fn4fzAaEK5QQ5YF64IJRrH54oq4pn3Kb7BwQ/jATM4O6N5xdEs4gMbqeHgCw==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
@@ -1820,12 +1820,12 @@
       "name": "undergrowth_core",
       "versions": [
         {
-          "releasedAt": "2026-12-07T16:35:36Z",
-          "publisherRef": "undergrowth_core-v0.9.8",
+          "releasedAt": "2026-12-09T10:28:02Z",
+          "publisherRef": "undergrowth_core-v0.9.15",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-undergrowth_core-module.lgx",
-          "size": 26293254,
-          "sha256": "9f4e213fb5b908f8e3950e1b77ee3493489692201c96d31bab637b55b26d81b1",
-          "rootHash": "70e720b7acc8e7bc23cb5060978644477f5e1845a2595a6cd9c821a0b6c53afc",
+          "size": 26417210,
+          "sha256": "0c74f730a581d2992bec7c5bb8a46b52b886dbb44c59564b8aafcb50aeb4d349",
+          "rootHash": "74fc227675976ff72ddd9bc0eccd9277008f7eeef09680d9149c00bbc3afe188",
           "manifest": {
             "author": "",
             "category": "game",
@@ -1838,12 +1838,12 @@
             "description": "Undergrowth game core: the deterministic engine (every client folds the world itself), order checking and the daily recalculation. Every method takes and returns JSON.",
             "display_name": "Undergrowth Core",
             "hashes": {
-              "assets": "bc245c18f9fdfeab13298bf18b4adf03bda2db44effc0f7151b198b9f2c330bf",
-              "root": "70e720b7acc8e7bc23cb5060978644477f5e1845a2595a6cd9c821a0b6c53afc",
-              "variants": "b18ef3eb74cfe1043ea096a20ae62cb8dd2aa56ca3a961dbaf03de33c25eb6c5",
-              "variants/darwin-arm64": "8fc7e8c3af9a85af0e580d1897292987b6f1cd3ab9802a5f2d30826605feea75",
-              "variants/linux-amd64": "77418e82ccbdf91306569ad08714c3a816bb3bef34d4d071ff9554bf03372544",
-              "variants/linux-arm64": "365a39a84928df72bb44c39c5fecec6b9840d7b3b8e30713dbe16f1073dd4f04"
+              "assets": "0e7695e9d7726a2b51f3e61dd4eaf3a41487a2feb5678df9122b4479d00b651c",
+              "root": "74fc227675976ff72ddd9bc0eccd9277008f7eeef09680d9149c00bbc3afe188",
+              "variants": "a18790b66bc39a3dcafccc9d70c4f663c1482afd379a07fe9cd33f808a9c98b2",
+              "variants/darwin-arm64": "3df45c10076e3048dacbd7da2febe8eb7937327e68de3f871d6f2b78662ba1b8",
+              "variants/linux-amd64": "9ad6fcf8d13f5d1b697d0a47a404caf3f2a3c58ef38592410ad88671d495d197",
+              "variants/linux-arm64": "1512a8831ed420bc2e6e8f6ea538b8979da5019306e1e358f068ef52d9606e51"
             },
             "icon": "",
             "main": {
@@ -1854,13 +1854,13 @@
             "manifestVersion": "0.7.0",
             "name": "undergrowth_core",
             "type": "core",
-            "version": "0.9.8"
+            "version": "0.9.15"
           },
           "signature": {
             "algorithm": "ed25519",
             "did": "did:jwk:eyJjcnYiOiJFZDI1NTE5Iiwia3R5IjoiT0tQIiwieCI6IjhkQWZFVUxudkUzcEFoTy14LWQ2UkxyckFaX0lpODdKbnBpQmJwQkxWcWMifQ",
             "linkedDids": [],
-            "signature": "J0V8JJXhtvseERxmXmj8HH5hQ6yBEwCTNpVwRT1pZi5E2LoiToAm4KEO6Ek0NShUnw86EdxdLI9ZOa8quygsAg==",
+            "signature": "xrEUV7XuIqVhY2YrMqvIdp3+jQSMJi3OyCl9kusDmIuqCLvlaM4vP10J56cVjejuGRR3qC+IU0i8c1o0C3OSBg==",
             "signer": {
               "name": "vpavlin",
               "url": "https://vpavlin.xyz"
