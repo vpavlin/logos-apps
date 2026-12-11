@@ -47,6 +47,11 @@
             "type": "ui_qml",
             "version": "0.1.13",
             "view": "qml/Main.qml"
+          },
+          "icon": {
+            "path": "c89f8e54fc9ae444f789cfe117fafe5f64e14be41901c91ab5d03fe2a153e138.png",
+            "sha256": "c89f8e54fc9ae444f789cfe117fafe5f64e14be41901c91ab5d03fe2a153e138",
+            "size": 11056
           }
         }
       ]
@@ -159,6 +164,11 @@
             "type": "ui_qml",
             "version": "0.4.3",
             "view": "qml/Main.qml"
+          },
+          "icon": {
+            "path": "d229afd698539498f1ae14bb70f7064a49170f2bb5c373017d782379df17c297.png",
+            "sha256": "d229afd698539498f1ae14bb70f7064a49170f2bb5c373017d782379df17c297",
+            "size": 2650
           }
         }
       ]
@@ -201,6 +211,11 @@
             "name": "bubble_core",
             "type": "core",
             "version": "0.4.3"
+          },
+          "icon": {
+            "path": "d229afd698539498f1ae14bb70f7064a49170f2bb5c373017d782379df17c297.png",
+            "sha256": "d229afd698539498f1ae14bb70f7064a49170f2bb5c373017d782379df17c297",
+            "size": 2650
           }
         }
       ]
@@ -249,6 +264,11 @@
               "url": "https://vpavlin.xyz"
             },
             "version": 1
+          },
+          "icon": {
+            "path": "74860ff4f1a741f8e9030c64eb44e1e72c60499f244739775a784cd12be3d648.png",
+            "sha256": "74860ff4f1a741f8e9030c64eb44e1e72c60499f244739775a784cd12be3d648",
+            "size": 14701
           }
         }
       ]
@@ -303,6 +323,11 @@
               "url": "https://vpavlin.xyz"
             },
             "version": 1
+          },
+          "icon": {
+            "path": "74860ff4f1a741f8e9030c64eb44e1e72c60499f244739775a784cd12be3d648.png",
+            "sha256": "74860ff4f1a741f8e9030c64eb44e1e72c60499f244739775a784cd12be3d648",
+            "size": 14701
           }
         }
       ]
@@ -345,6 +370,11 @@
             "type": "ui_qml",
             "version": "0.3.7",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "420759b8008907ca7cd1eeb19d2f0ccd6a3e1be2d45813e76de6fb2d692064db.png",
+            "sha256": "420759b8008907ca7cd1eeb19d2f0ccd6a3e1be2d45813e76de6fb2d692064db",
+            "size": 7278
           }
         }
       ]
@@ -386,6 +416,11 @@
             "name": "dufs_core",
             "type": "core",
             "version": "0.2.7"
+          },
+          "icon": {
+            "path": "420759b8008907ca7cd1eeb19d2f0ccd6a3e1be2d45813e76de6fb2d692064db.png",
+            "sha256": "420759b8008907ca7cd1eeb19d2f0ccd6a3e1be2d45813e76de6fb2d692064db",
+            "size": 7278
           }
         }
       ]
@@ -482,6 +517,11 @@
             "type": "ui_qml",
             "version": "0.22.1",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "b1c0d43fff4f77086e0d816034a90cc9d6fcba01e1f9c1062ca21b5ab8bfffd2.png",
+            "sha256": "b1c0d43fff4f77086e0d816034a90cc9d6fcba01e1f9c1062ca21b5ab8bfffd2",
+            "size": 1295
           }
         }
       ]
@@ -518,6 +558,11 @@
             "type": "ui_qml",
             "version": "0.3.4",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "4a5ab19771817ed879c4255af98e7135e8715ee1a09c61c3db50f87cda5836ec.png",
+            "sha256": "4a5ab19771817ed879c4255af98e7135e8715ee1a09c61c3db50f87cda5836ec",
+            "size": 28818
           }
         }
       ]
@@ -592,6 +637,11 @@
             "type": "ui_qml",
             "version": "0.5.0",
             "view": "qml/FreequenciesView.qml"
+          },
+          "icon": {
+            "path": "f7c603cbac3e11142eac1d6486cd8f07aeaf838903112a11477036aad5788940.png",
+            "sha256": "f7c603cbac3e11142eac1d6486cd8f07aeaf838903112a11477036aad5788940",
+            "size": 7129
           }
         }
       ]
@@ -699,6 +749,11 @@
             "type": "ui_qml",
             "version": "1.1.0",
             "view": "qml/Main.qml"
+          },
+          "icon": {
+            "path": "e8f98d896166fb9f6c4866d7d711eb9918e9d65eaed322f205dca49435dc98a5.png",
+            "sha256": "e8f98d896166fb9f6c4866d7d711eb9918e9d65eaed322f205dca49435dc98a5",
+            "size": 2432
           }
         }
       ]
@@ -739,6 +794,11 @@
             "name": "kith",
             "type": "core",
             "version": "0.3.3"
+          },
+          "icon": {
+            "path": "1b46a7198969ff80d506ad32cd58f203c502cfc5ad49cf5996d5fb4e61a8926a.png",
+            "sha256": "1b46a7198969ff80d506ad32cd58f203c502cfc5ad49cf5996d5fb4e61a8926a",
+            "size": 32916
           }
         }
       ]
@@ -775,6 +835,11 @@
             "type": "ui_qml",
             "version": "0.3.0",
             "view": "qml/Main.qml"
+          },
+          "icon": {
+            "path": "1b46a7198969ff80d506ad32cd58f203c502cfc5ad49cf5996d5fb4e61a8926a.png",
+            "sha256": "1b46a7198969ff80d506ad32cd58f203c502cfc5ad49cf5996d5fb4e61a8926a",
+            "size": 32916
           }
         }
       ]
@@ -810,6 +875,11 @@
             "type": "ui_qml",
             "version": "0.7.0",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "4c24b670cad32a8cae7c90b94ce6f44f0c9985d3e559300eafc5c3b8f76d7a87.png",
+            "sha256": "4c24b670cad32a8cae7c90b94ce6f44f0c9985d3e559300eafc5c3b8f76d7a87",
+            "size": 36409
           }
         }
       ]
@@ -939,6 +1009,11 @@
             "type": "ui_qml",
             "version": "0.3.0",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "a18dd6b72ddca4be1bb71126c0a516aa500b6c0be05ad27ed92125abe80e491b.png",
+            "sha256": "a18dd6b72ddca4be1bb71126c0a516aa500b6c0be05ad27ed92125abe80e491b",
+            "size": 18908
           }
         }
       ]
@@ -1014,6 +1089,11 @@
             "type": "ui_qml",
             "version": "0.1.0",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "d489851ab95ac37c851600a826a3dba0944d4600f73e42f6e579498191c84a27.png",
+            "sha256": "d489851ab95ac37c851600a826a3dba0944d4600f73e42f6e579498191c84a27",
+            "size": 15387
           }
         }
       ]
@@ -1091,6 +1171,11 @@
             "type": "ui_qml",
             "version": "0.9.0",
             "view": "qml/Main.qml"
+          },
+          "icon": {
+            "path": "95f5b5177c8bd2e16b477548c3d8d7db58e66f67feabd9ab77f3b13b8c76d196.png",
+            "sha256": "95f5b5177c8bd2e16b477548c3d8d7db58e66f67feabd9ab77f3b13b8c76d196",
+            "size": 53467
           }
         }
       ]
@@ -1166,6 +1251,11 @@
             "type": "ui_qml",
             "version": "0.3.0",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "ddb4f942f13030e8ce878584c97cc0c107c5d64a5b406b3966d048dabc1dd10d.png",
+            "sha256": "ddb4f942f13030e8ce878584c97cc0c107c5d64a5b406b3966d048dabc1dd10d",
+            "size": 16812
           }
         }
       ]
@@ -1242,6 +1332,11 @@
             "type": "ui_qml",
             "version": "0.5.1",
             "view": "qml/Main.qml"
+          },
+          "icon": {
+            "path": "4103ad7d15ca87d45e2d0ef6bb83e2183a78a355c43b78c282699614d1bf09ba.png",
+            "sha256": "4103ad7d15ca87d45e2d0ef6bb83e2183a78a355c43b78c282699614d1bf09ba",
+            "size": 8686
           }
         }
       ]
@@ -1284,6 +1379,11 @@
             "name": "reelcut_core",
             "type": "core",
             "version": "0.5.1"
+          },
+          "icon": {
+            "path": "4103ad7d15ca87d45e2d0ef6bb83e2183a78a355c43b78c282699614d1bf09ba.png",
+            "sha256": "4103ad7d15ca87d45e2d0ef6bb83e2183a78a355c43b78c282699614d1bf09ba",
+            "size": 8686
           }
         }
       ]
@@ -1321,6 +1421,11 @@
             "type": "ui_qml",
             "version": "0.6.0",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "3c06b06da9468b01d1707860c92acdcc45c7d74ff82533264191c15b9f6429bd.png",
+            "sha256": "3c06b06da9468b01d1707860c92acdcc45c7d74ff82533264191c15b9f6429bd",
+            "size": 9119
           }
         }
       ]
@@ -1444,6 +1549,11 @@
             ],
             "type": "core",
             "version": "0.12.7"
+          },
+          "icon": {
+            "path": "ec61e5bd8d2f52c73fafbd2e232312b344ad7fd5515450df305597dc6ad87568.png",
+            "sha256": "ec61e5bd8d2f52c73fafbd2e232312b344ad7fd5515450df305597dc6ad87568",
+            "size": 12132
           }
         }
       ]
@@ -1508,6 +1618,11 @@
             "type": "ui_qml",
             "version": "0.12.2",
             "view": "qml/CalendarView.qml"
+          },
+          "icon": {
+            "path": "ec61e5bd8d2f52c73fafbd2e232312b344ad7fd5515450df305597dc6ad87568.png",
+            "sha256": "ec61e5bd8d2f52c73fafbd2e232312b344ad7fd5515450df305597dc6ad87568",
+            "size": 12132
           }
         }
       ]
@@ -1543,6 +1658,11 @@
             "type": "ui_qml",
             "version": "0.14.0",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "c62de252f3bbb841fce1734cb14a67aaacc2c5d4585bdacc2a88bc0b0f2099b8.png",
+            "sha256": "c62de252f3bbb841fce1734cb14a67aaacc2c5d4585bdacc2a88bc0b0f2099b8",
+            "size": 56485
           }
         }
       ]
@@ -1578,6 +1698,11 @@
             "type": "ui_qml",
             "version": "0.52.0",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "e3e915833d818c111ffc97d7f8611a4089d4b9d11f3f0abaee942853a0f63f93.png",
+            "sha256": "e3e915833d818c111ffc97d7f8611a4089d4b9d11f3f0abaee942853a0f63f93",
+            "size": 45329
           }
         }
       ]
@@ -1651,6 +1776,11 @@
             "name": "storage_gateway",
             "type": "core",
             "version": "0.1.1"
+          },
+          "icon": {
+            "path": "bd17b2a964a655df9e0837d1723d49bb0d19e6ff0b5e77d7f65aff3a442d137f.png",
+            "sha256": "bd17b2a964a655df9e0837d1723d49bb0d19e6ff0b5e77d7f65aff3a442d137f",
+            "size": 5271
           }
         }
       ]
@@ -1725,6 +1855,11 @@
             "type": "ui_qml",
             "version": "0.5.17",
             "view": "Main.qml"
+          },
+          "icon": {
+            "path": "b616d4b65b82d4455a75f4e527dd9d4784cda3581965b43103a9830aeab890b4.png",
+            "sha256": "b616d4b65b82d4455a75f4e527dd9d4784cda3581965b43103a9830aeab890b4",
+            "size": 3039
           }
         }
       ]
@@ -1812,6 +1947,11 @@
               "url": "https://vpavlin.xyz"
             },
             "version": 1
+          },
+          "icon": {
+            "path": "9fee863a09dbb40f2e1e61a9e4b2cd375d165594f95c157bb580c0e92f8d6d91.png",
+            "sha256": "9fee863a09dbb40f2e1e61a9e4b2cd375d165594f95c157bb580c0e92f8d6d91",
+            "size": 11484
           }
         }
       ]
@@ -1937,6 +2077,11 @@
               "url": "https://vpavlin.xyz"
             },
             "version": 1
+          },
+          "icon": {
+            "path": "3f76aae2f9a1652b8088bc0377e14e2ea692288556af9e8dab5372d4eddb1ef5.png",
+            "sha256": "3f76aae2f9a1652b8088bc0377e14e2ea692288556af9e8dab5372d4eddb1ef5",
+            "size": 12226
           }
         }
       ]
@@ -2043,6 +2188,11 @@
               "url": "https://vpavlin.xyz"
             },
             "version": 1
+          },
+          "icon": {
+            "path": "3f76aae2f9a1652b8088bc0377e14e2ea692288556af9e8dab5372d4eddb1ef5.png",
+            "sha256": "3f76aae2f9a1652b8088bc0377e14e2ea692288556af9e8dab5372d4eddb1ef5",
+            "size": 12226
           }
         }
       ]
