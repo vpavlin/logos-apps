@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-15T08:53:13Z",
+  "generatedAt": "2026-12-15T14:27:38Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -804,12 +804,12 @@
       "name": "kith",
       "versions": [
         {
-          "releasedAt": "2026-10-12T15:15:21Z",
-          "publisherRef": "kith-v0.3.3",
+          "releasedAt": "2026-12-15T14:27:38Z",
+          "publisherRef": "kith-v0.4.1",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-kith-module.lgx",
-          "size": 12972982,
-          "sha256": "d15380ad6258e17ad262fb5b130a0862f323eb6fa138e4e609b3a606f2019e81",
-          "rootHash": "91340372c0785a22dd5e131aeb92ae816cb9c0a48989253cdc31c59beeb0c3f9",
+          "size": 13045334,
+          "sha256": "3c40b85bd9bb1f7afc908b63972e5de754ba3c7bc01ee65b9c762cfeec3333ff",
+          "rootHash": "6882b76feb2ea6e90a108480505579351405b535e50b3b897c7ac22d80695dcb",
           "manifest": {
             "author": "",
             "category": "general",
@@ -819,12 +819,12 @@
             "description": "Contacts and address book module for Logos Core",
             "display_name": "Kith Core",
             "hashes": {
-              "assets": "d0d6048cd476815dd6524d249f827cc2550e365953c041f4e503f4896954b856",
-              "root": "91340372c0785a22dd5e131aeb92ae816cb9c0a48989253cdc31c59beeb0c3f9",
-              "variants": "3f79f71a53a80c91e92c4631188a11593849eec8e1f589155d613f570ba3a765",
-              "variants/darwin-arm64": "d3e3d89640ac9378370f1b00408dac318da9f4057e53bad38ad8b897c6521876",
-              "variants/linux-amd64": "946ecba824a67f08a8a9b576a0f62f43ae29fbd7ddc2f40bf19ea3860ae1f91c",
-              "variants/linux-arm64": "d8e42e890413ac35245e3fb876385eadb4223b589753fe83302dfc4c58910fac"
+              "assets": "6524e917100ec5847de06a57d97e3b0f2aeb95172e51da700d3168dcaf815685",
+              "root": "6882b76feb2ea6e90a108480505579351405b535e50b3b897c7ac22d80695dcb",
+              "variants": "66fc435945800c535a0b07b0772b21a2d034bbb549ef9626bdeba270f15e97fc",
+              "variants/darwin-arm64": "9ea6f25341188c092dcc639c210eed5020ae76801113c358dcd07ad75a2a24ef",
+              "variants/linux-amd64": "0b7136dab3192020b2469b2570ee0598da2064d79edfc870051d1785a4185e28",
+              "variants/linux-arm64": "dccb03733d1b0e994a4d9db7ceb2ab68c1c77df4520697a031f2559b13098813"
             },
             "icon": "assets/icon.png",
             "main": {
@@ -835,7 +835,7 @@
             "manifestVersion": "0.6.0",
             "name": "kith",
             "type": "core",
-            "version": "0.3.3"
+            "version": "0.4.1"
           },
           "icon": {
             "path": "1b46a7198969ff80d506ad32cd58f203c502cfc5ad49cf5996d5fb4e61a8926a.png",
@@ -1556,12 +1556,12 @@
       "name": "scala",
       "versions": [
         {
-          "releasedAt": "2026-10-20T13:16:24Z",
-          "publisherRef": "scala-v0.12.7",
+          "releasedAt": "2026-12-15T14:27:38Z",
+          "publisherRef": "scala-v0.13.1",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-scala-module.lgx",
-          "size": 13899796,
-          "sha256": "fe0f467e0001ee602a09b2d9f053ba375986f6e39582918aa226ae99b58fa58f",
-          "rootHash": "50a21831eb0bb5f6b01e801e83adb5d11bed805ed5b975caef5b857acc5c1b87",
+          "size": 13943811,
+          "sha256": "b34f1d87d9e2eb997d5a22b4faabd76c8c1d3398165274ad3a5a78dc06d98221",
+          "rootHash": "adc209064b0e5987d227fd32fec9349e2a9ae6e725594997721fde5eac5fe566",
           "manifest": {
             "author": "",
             "category": "general",
@@ -1571,12 +1571,12 @@
             "description": "Secure Calendar App \u2014 privacy-first shared calendar module for Logos Core",
             "display_name": "Scala Core",
             "hashes": {
-              "assets": "9b45769e10e30a67589236487c0799439f1e09304220713dfa77206ec093b3f1",
-              "root": "50a21831eb0bb5f6b01e801e83adb5d11bed805ed5b975caef5b857acc5c1b87",
-              "variants": "7853a3d5c6bd46e3fdac237d83f042b7628d7390811fb0bc733130980a76399c",
-              "variants/darwin-arm64": "3d36daefeadcbaaba5b1e52418f9ff18b153119af47bdbba401573976e602728",
-              "variants/linux-amd64": "77723fb2986c6c58398e8d109c89617d0f39911bdfa698e8a7ae7e3daf7c7b69",
-              "variants/linux-arm64": "5c546bb3bf03e19e2dc91ec7eb630915494a0f719ab4f6b9f8be315d5fcaabb5"
+              "assets": "85a177fea420f07c9825995e5cba9b91de20f511500a76d5861df78b9fea2274",
+              "root": "adc209064b0e5987d227fd32fec9349e2a9ae6e725594997721fde5eac5fe566",
+              "variants": "0d11578fe7948d657529b9aff644ec5e75a40894312af75fa2067c6e5b7b6201",
+              "variants/darwin-arm64": "720a5fc228d19127183efa76e011e933b045c2cca9971b752df60110f048cc7a",
+              "variants/linux-amd64": "d47703cdf6b6253dcb4b2658223d13bc85d916d637121f3b741498537f05afc5",
+              "variants/linux-arm64": "4451a6dca43962d22bd8510711dea45ed8f7e5f42ccc0dea9e67eaaa79ced477"
             },
             "icon": "assets/icon.png",
             "main": {
@@ -1590,7 +1590,7 @@
               "storage_module"
             ],
             "type": "core",
-            "version": "0.12.7"
+            "version": "0.13.1"
           },
           "icon": {
             "path": "ec61e5bd8d2f52c73fafbd2e232312b344ad7fd5515450df305597dc6ad87568.png",
