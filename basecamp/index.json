@@ -1786,44 +1786,6 @@
       ]
     },
     {
-      "name": "storage_module",
-      "versions": [
-        {
-          "releasedAt": "2026-10-13T13:54:56Z",
-          "publisherRef": "storage_module-v3.0.3",
-          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-storage_module-module.lgx",
-          "size": 38961122,
-          "sha256": "649bd537a902b8ab50902665834307fcffe04a79113b1e62cecb040b0c8008fa",
-          "rootHash": "75e4c0055eea081b50460a268611d96062c849b7ebe5286500c11d1ab011b0ec",
-          "manifest": {
-            "author": "Logos Core Team",
-            "category": "protocol",
-            "dependencies": [],
-            "description": "Storage module",
-            "display_name": "Storage Module",
-            "hashes": {
-              "assets": "9e9040d16dcb1766bca49db8e0c7ebd12e32dc9b2cc2e5f0a050cb06eb0106aa",
-              "root": "75e4c0055eea081b50460a268611d96062c849b7ebe5286500c11d1ab011b0ec",
-              "variants": "2f18325b210f7881a3983a3c79c0b3255772fc4cf13d5c6591ab593d7ce152a4",
-              "variants/darwin-arm64": "8673fd9992dc563acb484abc36b1c4b3f2a600d11ca4b5dfec723615a1528df7",
-              "variants/linux-amd64": "6226ddea32822d6fff2f03b509e5cfc439389bbf7b4cc979fbde00044c840b33",
-              "variants/linux-arm64": "979b3161fcf69dd6727ded2f15c595a154ab44d5344d459498fa1cb2f3b38bba"
-            },
-            "icon": "",
-            "main": {
-              "darwin-arm64": "storage_module_plugin.dylib",
-              "linux-amd64": "storage_module_plugin.so",
-              "linux-arm64": "storage_module_plugin.so"
-            },
-            "manifestVersion": "0.6.0",
-            "name": "storage_module",
-            "type": "core",
-            "version": "3.0.3"
-          }
-        }
-      ]
-    },
-    {
       "name": "swamp",
       "versions": [
         {
