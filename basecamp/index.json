@@ -1,37 +1,41 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-15T14:27:38Z",
+  "generatedAt": "2026-12-15T20:38:28Z",
   "packages": [
     {
       "name": "ai_gateway",
       "versions": [
         {
-          "releasedAt": "2026-11-25T13:41:11Z",
-          "publisherRef": "ai_gateway-v0.1.13",
+          "releasedAt": "2026-12-15T20:38:28Z",
+          "publisherRef": "ai_gateway-v0.4.6",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-ai_gateway-module.lgx",
-          "size": 85261,
-          "sha256": "3c8c877a083f3c07a203d7610dd4df451fb583ef6725c5d94fc01cd4ae8dd4f9",
-          "rootHash": "e0f0e6b1100abd8bb7a852fb55d57e242d4257eeb9b999c475154e962fc34215",
+          "size": 12460516,
+          "sha256": "83d3b3808208f3e5646d57338761c07ed6c0dad6df91e393c354d28721aff9ea",
+          "rootHash": "a52d531b666965869d582521f82af8b49cbb4339b592725f77077d1f7cb4bab3",
           "manifest": {
             "author": "",
             "category": "productivity",
             "dependencies": [
               "ai_gateway_core"
             ],
-            "description": "AI for every Logos app, local or private first. Set up local models (Ollama, llama.cpp, LM Studio) and private or decentralised providers (Venice, NEAR AI, Nillion nilAI, Morpheus, AkashML) with guided onboarding, chat with them, and let other apps ask AI through the ai.ask and ai.chat intents: you see who asks and exactly what is sent, choose the model and its privacy, and the answer goes back to the app. A view over the ai_gateway_core module.",
+            "description": "AI for every Logos app, local or private first. Set up local models (Ollama, llama.cpp, LM Studio) and private or decentralised providers (Venice, NEAR AI, Nillion nilAI, Morpheus, AkashML) with guided onboarding, chat with them, and let other apps ask AI through the ai.ask and ai.chat intents: you see who asks and exactly what is sent, choose the model and its privacy, and the answer goes back to the app. A view over the ai_gateway_core module, through its own backend module.",
             "display_name": "AI Gateway",
             "hashes": {
-              "assets": "8a7d56881f419eb4ea657ee0de6130f7f63cd65c2b0e6448ac389b1e2795a970",
-              "root": "e0f0e6b1100abd8bb7a852fb55d57e242d4257eeb9b999c475154e962fc34215",
-              "variants": "ab27cc04c54f18ba275e8991453fe0407d309f810728d48bee3df80c83de52e7",
-              "variants/darwin-arm64": "526aabc0ccb8ce0245a9fe3fc7b564910d4e040ab5ee9d05772e741f185e5066",
-              "variants/linux-amd64": "526aabc0ccb8ce0245a9fe3fc7b564910d4e040ab5ee9d05772e741f185e5066",
-              "variants/linux-arm64": "526aabc0ccb8ce0245a9fe3fc7b564910d4e040ab5ee9d05772e741f185e5066"
+              "assets": "f8a11265c37d97eea8b5306171c8e93451dd550eb4673d7e7eeb14f9aff3da7a",
+              "root": "a52d531b666965869d582521f82af8b49cbb4339b592725f77077d1f7cb4bab3",
+              "variants": "1da3f808d88e101648d32b265f23287623930d612c9c8b0a36c1c99f68587993",
+              "variants/darwin-arm64": "317c4470d30fbc7cdb90e7120cf27d248c8f3d0bcc1a5f6156216d80f6866fae",
+              "variants/linux-amd64": "e74055bde0af493851832988ada9cdacf17e638edefda08719ef51d67ade54d0",
+              "variants/linux-arm64": "9a069240d0ac5c69448ee77a0b7d7acb455604ac6e3b0532ccfe7ea2bd20f217"
             },
             "icon": "assets/icon.png",
-            "main": {},
-            "manifestVersion": "0.6.0",
+            "main": {
+              "darwin-arm64": "ai_gateway_backend_plugin.dylib",
+              "linux-amd64": "ai_gateway_backend_plugin.so",
+              "linux-arm64": "ai_gateway_backend_plugin.so"
+            },
+            "manifestVersion": "0.7.0",
             "name": "ai_gateway",
             "provides": [
               {
@@ -45,7 +49,7 @@
               }
             ],
             "type": "ui_qml",
-            "version": "0.1.13",
+            "version": "0.4.6",
             "view": "qml/Main.qml"
           },
           "icon": {
@@ -60,25 +64,25 @@
       "name": "ai_gateway_core",
       "versions": [
         {
-          "releasedAt": "2026-11-25T13:41:11Z",
-          "publisherRef": "ai_gateway_core-v0.1.10",
+          "releasedAt": "2026-12-15T20:38:28Z",
+          "publisherRef": "ai_gateway_core-v0.2.11",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-ai_gateway_core-module.lgx",
-          "size": 12716620,
-          "sha256": "b196189e81fa169c2793c135c50464113c3bbf35b11a2b7dde370ec95c9321bb",
-          "rootHash": "999d607bd39693430e0061a2d8078d1a8659e3935d96f9f9fb1d56ae0e45aa2d",
+          "size": 13174773,
+          "sha256": "941dd5cf932cc1465bcad3881a0018751a11029abe4c226d7d91c7ed132bedba",
+          "rootHash": "d83f0bc5a8784c616f7036db90c578b77f06e6b9d963d9ceb93f17f143262a3a",
           "manifest": {
             "author": "",
             "category": "productivity",
             "dependencies": [],
-            "description": "AI Gateway core: one OpenAI-compatible way in to AI for every Logos app. Connectors to local runtimes (Ollama, llama.cpp, LM Studio) and private or decentralised providers (Venice, NEAR AI, Nillion nilAI, Morpheus, AkashML, any OpenAI-compatible endpoint), routing that never goes below the privacy a caller asks for, streaming jobs, per-app usage, keys in a private file, and an optional local OpenAI endpoint on 127.0.0.1.",
+            "description": "AI Gateway core: one OpenAI-compatible way in to AI for every Logos app. Connectors to local runtimes (Ollama, llama.cpp, LM Studio) and private or decentralised providers (Routstr paid with Cashu e-cash, Venice, NEAR AI, Nillion nilAI, Morpheus, AkashML, any OpenAI-compatible endpoint), routing that never goes below the privacy a caller asks for, streaming jobs, per-app usage, keys in a private file, and an optional local OpenAI endpoint on 127.0.0.1.",
             "display_name": "AI Gateway (core)",
             "hashes": {
-              "assets": "a7d1d9ebf5144effe2b1f8f1fb1b52421649156b411f9579de8cf7f43d59c7a5",
-              "root": "999d607bd39693430e0061a2d8078d1a8659e3935d96f9f9fb1d56ae0e45aa2d",
-              "variants": "35ed4a8456d359b58d6fc1b196f2c92ffecb836c233e9b15d1ffb533fee9f0ff",
-              "variants/darwin-arm64": "cb4d57b45f3ec0c3f6f9db63a3878c7a0f248ac1446cdeff2abc5c266c229dee",
-              "variants/linux-amd64": "57774a7c2e9259d0c0879c9a8cce6013066fe9f2c05747549e0dacced096ea2f",
-              "variants/linux-arm64": "ec7222e01d7cb6cd045da6b7e589857b530eb9691729412c278428e45ead9699"
+              "assets": "f3f2cbe496fea3d57673de14c06df4c1c6d36cd4fa9d1c3f261c725849d8d91e",
+              "root": "d83f0bc5a8784c616f7036db90c578b77f06e6b9d963d9ceb93f17f143262a3a",
+              "variants": "4b03b42ac0df9c6ca11d2f101a3d0aa09a67c7ff0ae5956306c4346889b94d64",
+              "variants/darwin-arm64": "fce50e5a8ba625f0425b0ac4fe3d2bfb07055859306b1b0f2c7b1219a3a4befb",
+              "variants/linux-amd64": "e208f7681b16e6a302bab2f20ba92c39af581f71667f3afb4c894cf41268c8ea",
+              "variants/linux-arm64": "cf821aa1c633d1131676ada97078d95e77145947683ec50764a14dfebd69213d"
             },
             "icon": "",
             "main": {
@@ -86,10 +90,13 @@
               "linux-amd64": "ai_gateway_core_plugin.so",
               "linux-arm64": "ai_gateway_core_plugin.so"
             },
-            "manifestVersion": "0.6.0",
+            "manifestVersion": "0.7.0",
             "name": "ai_gateway_core",
+            "optional_dependencies": [
+              "routstr_core"
+            ],
             "type": "core",
-            "version": "0.1.10"
+            "version": "0.2.11"
           }
         }
       ]
