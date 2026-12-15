@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-15T20:38:28Z",
+  "generatedAt": "2026-12-15T21:27:10Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -1233,12 +1233,12 @@
       "name": "perun_core",
       "versions": [
         {
-          "releasedAt": "2026-11-02T11:21:59Z",
-          "publisherRef": "perun_core-v0.10.4",
+          "releasedAt": "2026-12-15T21:27:10Z",
+          "publisherRef": "perun_core-v0.11.1",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-perun_core-module.lgx",
-          "size": 18130677,
-          "sha256": "2dcc57a588e5bc78d9e0225817f53055187e55fe3786cb607f33ecf8b319e6e5",
-          "rootHash": "da91d7ea6ceac13ed78f217c4b72e206e14848f2e11e76dcc4ded766d82fc416",
+          "size": 18228348,
+          "sha256": "680896873749c969fa39d218038b830534a9c11abf191aee99cad047cfd1fe0d",
+          "rootHash": "b9bbee6a93a090f4202f5a027e52187b0b10525079e5341d8dfc33a2c66f526f",
           "manifest": {
             "author": "",
             "category": "fitness",
@@ -1248,12 +1248,12 @@
             "description": "Perun engine + sync core: pairing/identity, the loam_core Delivery transport, the run + annotation event-log fold, the SQLite store and the embedded content-addressed media hub. Runs headless (the always-on hub) and behind the perun_analytics view.",
             "display_name": "Perun Core",
             "hashes": {
-              "assets": "1c2b23097591609f3739fb1133e5a0be5271ed74e7179c473abe1ef58567c781",
-              "root": "da91d7ea6ceac13ed78f217c4b72e206e14848f2e11e76dcc4ded766d82fc416",
-              "variants": "2293f831fe6852ebde1d3280d1d3479f59f870d2322c510d7378e5be83c15f43",
-              "variants/darwin-arm64": "9f9c2cd6949158fba9dbdbc5c588838ab9466f5f4e28214b14a2d26dd0bab914",
-              "variants/linux-amd64": "2790da93c56c3c9641edf837462ef31410d39edec54cf2c08d451917c6db40e3",
-              "variants/linux-arm64": "9faf1ae2d7ff8f3566251c8a6cc891660e5b1b03c7f358209b043d79f61c8876"
+              "assets": "c04f0a1a6127bbab0aae6ea8d341b68cc11d9b8e65caa2629d8934f0faa2b203",
+              "root": "b9bbee6a93a090f4202f5a027e52187b0b10525079e5341d8dfc33a2c66f526f",
+              "variants": "875a0e21dbe672dd69db028e1e0f455cb59e6cc91fef1cba611486d77a5d3cb3",
+              "variants/darwin-arm64": "5cc8ce9215478174b163be3a5cf929dedb5450532b69066254caa42baafaae61",
+              "variants/linux-amd64": "84aa6903d810b512794452bce26fad1763623c89b1cb9ace038741fd8ae0c48b",
+              "variants/linux-arm64": "de2328cc569c22aacba4057a0cc242c4cd107ad1b4279c8c175e4a6cd7fe3b4c"
             },
             "icon": "",
             "main": {
@@ -1264,7 +1264,7 @@
             "manifestVersion": "0.6.0",
             "name": "perun_core",
             "type": "core",
-            "version": "0.10.4"
+            "version": "0.11.1"
           }
         }
       ]
