@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-09T14:18:42Z",
+  "generatedAt": "2026-12-15T08:53:13Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -603,45 +603,87 @@
       ]
     },
     {
+      "name": "freequencies_core",
+      "versions": [
+        {
+          "releasedAt": "2026-12-15T08:53:13Z",
+          "publisherRef": "freequencies_core-v0.3.0",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-freequencies_core-module.lgx",
+          "size": 12178783,
+          "sha256": "2ff2862a5596064ee6b11e95ba9e9c9fd8e3ad31875c2d32b78ea88621ae4fa1",
+          "rootHash": "358a6d8ebfe4aed735fdfbd03a9c080e24fd3ed24c76ce2629819e8d5fb4a7bc",
+          "manifest": {
+            "author": "",
+            "category": "general",
+            "dependencies": [],
+            "description": "Freequencies background helper: fetches the public event listings for Lisbon (Luma's official feed) for the Freequencies view, which has no network access of its own. Also fetches weather forecasts from Open-Meteo for the view. Only fixed, official addresses.",
+            "display_name": "Freequencies Core",
+            "hashes": {
+              "assets": "8d155282090edaf4fbd36f42deeb90844a72824258924728f7ab7fd368ebe5ae",
+              "root": "358a6d8ebfe4aed735fdfbd03a9c080e24fd3ed24c76ce2629819e8d5fb4a7bc",
+              "variants": "ad69a23f229a892aa5a965b099d21bdc91aa33598d2813cfa873d0a5011b6e63",
+              "variants/darwin-arm64": "63aff931623cf1f28348c795ac9cc1072b11dd56cd277baa254eb9e84c1e0bec",
+              "variants/linux-amd64": "da6999d15d301bc0f47d1d831e0197ea450977303f30c5ebebba167eed0e9ba0",
+              "variants/linux-arm64": "b6a9a55eea2d8ab5ffb004765c4d92ac561245ebaf4f0a518306d144193ca863"
+            },
+            "icon": "",
+            "main": {
+              "darwin-arm64": "freequencies_core_plugin.dylib",
+              "linux-amd64": "freequencies_core_plugin.so",
+              "linux-arm64": "freequencies_core_plugin.so"
+            },
+            "manifestVersion": "0.7.0",
+            "name": "freequencies_core",
+            "type": "core",
+            "version": "0.3.0"
+          }
+        }
+      ]
+    },
+    {
       "name": "freequencies_ui",
       "versions": [
         {
-          "releasedAt": "2026-10-12T15:15:21Z",
-          "publisherRef": "freequencies_ui-v0.5.0",
+          "releasedAt": "2026-12-15T08:53:13Z",
+          "publisherRef": "freequencies_ui-v0.16.0",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-freequencies_ui-module.lgx",
-          "size": 100363,
-          "sha256": "1f41cd022292921ddfecbffff41c0df17eceb83ac4d868ef6880b1dcfde8f0fe",
-          "rootHash": "2e2b9550a70b8a639b01a0c04a1dcd20f9827961733a32a35f3abca40df753a7",
+          "size": 889753,
+          "sha256": "41b5e5f70934868288ee8ab79ab65511850a2c563773a174c68472a005170573",
+          "rootHash": "aa101b47a256ffedeb4e1a946282d81a991c8dfb819e7c8780a40083ea65ff31",
           "manifest": {
             "author": "",
             "category": "general",
             "dependencies": [
               "scala",
+              "loam_core",
               "kith",
               "whisperbox_core"
             ],
-            "description": "Freequencies: organise club nights on top of the Scala calendar: venues, status, line-up and fees with artists from Kith, booking/crew/guest-list forms from WhisperBox, comments",
+            "description": "Freequencies: the coordination tool for Lisbon's independent culture, built on Scala's calendar app (a fork of its view over the scala core)",
             "display_name": "Freequencies",
             "hashes": {
-              "assets": "c7d459a5aefffd4829a54504283c7b292dcc6ea02c1677af42bde5f7f3c77ee6",
-              "root": "2e2b9550a70b8a639b01a0c04a1dcd20f9827961733a32a35f3abca40df753a7",
-              "variants": "1eb90bfe16664bac1a91056141c4c063658256500f9fd2209eedee88b1be6d6f",
-              "variants/darwin-arm64": "377ae3af23100887556c782d4c7a48756485d1008cdfdc02fa748d043a058e3d",
-              "variants/linux-amd64": "377ae3af23100887556c782d4c7a48756485d1008cdfdc02fa748d043a058e3d",
-              "variants/linux-arm64": "377ae3af23100887556c782d4c7a48756485d1008cdfdc02fa748d043a058e3d"
+              "assets": "309293d1fc3579e02dd0875a6ddba84699efdf529bfaf65f17d25fd17b3e7fa9",
+              "root": "aa101b47a256ffedeb4e1a946282d81a991c8dfb819e7c8780a40083ea65ff31",
+              "variants": "9db4717d0432e999fd6cf6c45d33631463ecb858222e2a6cd2ee208ac20ff932",
+              "variants/darwin-arm64": "3739e7ff8c18bb4f04b2bcf46fcb345ff2c040779f3b31a3ec9c04f662539410",
+              "variants/linux-amd64": "3739e7ff8c18bb4f04b2bcf46fcb345ff2c040779f3b31a3ec9c04f662539410",
+              "variants/linux-arm64": "3739e7ff8c18bb4f04b2bcf46fcb345ff2c040779f3b31a3ec9c04f662539410"
             },
             "icon": "assets/icon.png",
             "main": {},
-            "manifestVersion": "0.6.0",
+            "manifestVersion": "0.7.0",
             "name": "freequencies_ui",
+            "optional_dependencies": [
+              "freequencies_core"
+            ],
             "type": "ui_qml",
-            "version": "0.5.0",
+            "version": "0.16.0",
             "view": "qml/FreequenciesView.qml"
           },
           "icon": {
-            "path": "f7c603cbac3e11142eac1d6486cd8f07aeaf838903112a11477036aad5788940.png",
-            "sha256": "f7c603cbac3e11142eac1d6486cd8f07aeaf838903112a11477036aad5788940",
-            "size": 7129
+            "path": "f103b4e5177dd7431121adb4ecb77a9cea788d32c6e0c8d820ff6590b4550654.png",
+            "sha256": "f103b4e5177dd7431121adb4ecb77a9cea788d32c6e0c8d820ff6590b4550654",
+            "size": 25961
           }
         }
       ]
