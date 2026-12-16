@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-15T21:27:10Z",
+  "generatedAt": "2026-12-16T10:29:10Z",
   "packages": [
     {
       "name": "ai_gateway",
       "versions": [
         {
-          "releasedAt": "2026-12-15T20:38:28Z",
-          "publisherRef": "ai_gateway-v0.4.6",
+          "releasedAt": "2026-12-16T10:29:10Z",
+          "publisherRef": "ai_gateway-v0.4.9",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-ai_gateway-module.lgx",
-          "size": 12460516,
-          "sha256": "83d3b3808208f3e5646d57338761c07ed6c0dad6df91e393c354d28721aff9ea",
-          "rootHash": "a52d531b666965869d582521f82af8b49cbb4339b592725f77077d1f7cb4bab3",
+          "size": 12501788,
+          "sha256": "b966227dd1fdbbc5c1cf36f7071c6cb8fa090e08285115ab7b9bb64b64d4988c",
+          "rootHash": "9869779b8b858f5402a7f52f653cc3730f3b6b1b7fb04d27f4860640a04f75ea",
           "manifest": {
             "author": "",
             "category": "productivity",
@@ -22,12 +22,12 @@
             "description": "AI for every Logos app, local or private first. Set up local models (Ollama, llama.cpp, LM Studio) and private or decentralised providers (Venice, NEAR AI, Nillion nilAI, Morpheus, AkashML) with guided onboarding, chat with them, and let other apps ask AI through the ai.ask and ai.chat intents: you see who asks and exactly what is sent, choose the model and its privacy, and the answer goes back to the app. A view over the ai_gateway_core module, through its own backend module.",
             "display_name": "AI Gateway",
             "hashes": {
-              "assets": "f8a11265c37d97eea8b5306171c8e93451dd550eb4673d7e7eeb14f9aff3da7a",
-              "root": "a52d531b666965869d582521f82af8b49cbb4339b592725f77077d1f7cb4bab3",
-              "variants": "1da3f808d88e101648d32b265f23287623930d612c9c8b0a36c1c99f68587993",
-              "variants/darwin-arm64": "317c4470d30fbc7cdb90e7120cf27d248c8f3d0bcc1a5f6156216d80f6866fae",
-              "variants/linux-amd64": "e74055bde0af493851832988ada9cdacf17e638edefda08719ef51d67ade54d0",
-              "variants/linux-arm64": "9a069240d0ac5c69448ee77a0b7d7acb455604ac6e3b0532ccfe7ea2bd20f217"
+              "assets": "684c4e9245245a9b0f325c930d9401eca4171746208ddb0345d7fb68eaeca973",
+              "root": "9869779b8b858f5402a7f52f653cc3730f3b6b1b7fb04d27f4860640a04f75ea",
+              "variants": "b73cbbcd7cb053d58a5f0e4e740de55fd931c16a22c2998e5941a010f5eedf55",
+              "variants/darwin-arm64": "d28448e95670dcb541cf7bc620d7e4c4c4e321d79027dc66ece7dabd73af7444",
+              "variants/linux-amd64": "eada8c4baae3928ea937ec2c1b5625f98d73daa9a0e430651f72e29ff7d5a014",
+              "variants/linux-arm64": "9eee70630e71c3cdc6e598b67bfcaea65a44b66fa207bdfdbbef1dafab1a0635"
             },
             "icon": "assets/icon.png",
             "main": {
@@ -49,7 +49,7 @@
               }
             ],
             "type": "ui_qml",
-            "version": "0.4.6",
+            "version": "0.4.9",
             "view": "qml/Main.qml"
           },
           "icon": {
@@ -64,12 +64,12 @@
       "name": "ai_gateway_core",
       "versions": [
         {
-          "releasedAt": "2026-12-15T20:38:28Z",
-          "publisherRef": "ai_gateway_core-v0.2.11",
+          "releasedAt": "2026-12-16T10:29:10Z",
+          "publisherRef": "ai_gateway_core-v0.2.14",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-ai_gateway_core-module.lgx",
-          "size": 13174773,
-          "sha256": "941dd5cf932cc1465bcad3881a0018751a11029abe4c226d7d91c7ed132bedba",
-          "rootHash": "d83f0bc5a8784c616f7036db90c578b77f06e6b9d963d9ceb93f17f143262a3a",
+          "size": 13297313,
+          "sha256": "6b4205f0bd04852e4c2fbbc0cbbbc0a7145875b40685bb2a5df9b54a63c13126",
+          "rootHash": "eefbf0b6f053eebce513f44978ea6e992bf8df851a4c0a39f75153a7083545fd",
           "manifest": {
             "author": "",
             "category": "productivity",
@@ -77,12 +77,12 @@
             "description": "AI Gateway core: one OpenAI-compatible way in to AI for every Logos app. Connectors to local runtimes (Ollama, llama.cpp, LM Studio) and private or decentralised providers (Routstr paid with Cashu e-cash, Venice, NEAR AI, Nillion nilAI, Morpheus, AkashML, any OpenAI-compatible endpoint), routing that never goes below the privacy a caller asks for, streaming jobs, per-app usage, keys in a private file, and an optional local OpenAI endpoint on 127.0.0.1.",
             "display_name": "AI Gateway (core)",
             "hashes": {
-              "assets": "f3f2cbe496fea3d57673de14c06df4c1c6d36cd4fa9d1c3f261c725849d8d91e",
-              "root": "d83f0bc5a8784c616f7036db90c578b77f06e6b9d963d9ceb93f17f143262a3a",
-              "variants": "4b03b42ac0df9c6ca11d2f101a3d0aa09a67c7ff0ae5956306c4346889b94d64",
-              "variants/darwin-arm64": "fce50e5a8ba625f0425b0ac4fe3d2bfb07055859306b1b0f2c7b1219a3a4befb",
-              "variants/linux-amd64": "e208f7681b16e6a302bab2f20ba92c39af581f71667f3afb4c894cf41268c8ea",
-              "variants/linux-arm64": "cf821aa1c633d1131676ada97078d95e77145947683ec50764a14dfebd69213d"
+              "assets": "49cc666f635303b4d28e01cd4566e02f39431997f4af5827c79658e1d733372f",
+              "root": "eefbf0b6f053eebce513f44978ea6e992bf8df851a4c0a39f75153a7083545fd",
+              "variants": "11fb7615896e59471344b048f8782116db7abf829b673218e59f9b5c3bd3a40b",
+              "variants/darwin-arm64": "25492c33802f27d6515e013c4ca418b139a515023aa3dc6dc70244c9fd490bd3",
+              "variants/linux-amd64": "07c579455e1181127968f9a36b4fbea53863ff0cc45c0ea02d4b8594cc7dde8a",
+              "variants/linux-arm64": "77e46b0fd3c468e9e968c1871a4384d2bcf30c2a8bf432539166e943ef66ad5a"
             },
             "icon": "",
             "main": {
@@ -96,7 +96,7 @@
               "routstr_core"
             ],
             "type": "core",
-            "version": "0.2.11"
+            "version": "0.2.14"
           }
         }
       ]
@@ -223,6 +223,95 @@
             "path": "d229afd698539498f1ae14bb70f7064a49170f2bb5c373017d782379df17c297.png",
             "sha256": "d229afd698539498f1ae14bb70f7064a49170f2bb5c373017d782379df17c297",
             "size": 2650
+          }
+        }
+      ]
+    },
+    {
+      "name": "cashu_wallet_module",
+      "versions": [
+        {
+          "releasedAt": "2026-12-16T10:29:10Z",
+          "publisherRef": "cashu_wallet_module-v0.2.11",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-cashu_wallet_module-module.lgx",
+          "size": 28040520,
+          "sha256": "fa8baabc8787b28d9999d668f308e2ffff13103665663205cbc40dc0c3f37c83",
+          "rootHash": "ba0ad831e4b07cc78c30153d57d8b025c230931cc3e818d09d0f982703d49e59",
+          "manifest": {
+            "author": "vpavlin",
+            "category": "wallet",
+            "dependencies": [
+              {
+                "name": "tor_module",
+                "version": "~0.2.0"
+              }
+            ],
+            "description": "A Cashu e-cash wallet for Logos: coins from any Cashu mint, reached through Tor (tor_module). Apps spend only within a limit the user approved for them (a grant), and see nothing else of the wallet. Every call to a mint is written down first, so a lost answer never loses coins.",
+            "display_name": "Cashu Wallet",
+            "hashes": {
+              "assets": "02ffb3bcfa7de1a1409f7562fed3c0860c54836a0eb0d0bbae17e6f302d0a0c6",
+              "root": "ba0ad831e4b07cc78c30153d57d8b025c230931cc3e818d09d0f982703d49e59",
+              "variants": "7962a170b1e54b03416748f0937a27774bc675210da3a87112dec9d96d1adedb",
+              "variants/darwin-arm64": "30f0c43fcc055dc433d95af270199b7564d7f24eb377c8a266e9e8625ceedee1",
+              "variants/linux-amd64": "29942a2515f768b17669b86338519d64687d6d3289ad4a96d98b0e17c371833e",
+              "variants/linux-arm64": "e6c364ced52dddedfe12c9060174b6ed42116496baa286bc4357fcb461085a4e"
+            },
+            "icon": "",
+            "main": {
+              "darwin-arm64": "cashu_wallet_module_plugin.dylib",
+              "linux-amd64": "cashu_wallet_module_plugin.so",
+              "linux-arm64": "cashu_wallet_module_plugin.so"
+            },
+            "manifestVersion": "0.7.0",
+            "name": "cashu_wallet_module",
+            "type": "core",
+            "version": "0.2.11"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cashu_wallet_ui",
+      "versions": [
+        {
+          "releasedAt": "2026-12-16T10:29:10Z",
+          "publisherRef": "cashu_wallet_ui-v0.4.12",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-cashu_wallet_ui-module.lgx",
+          "size": 12463506,
+          "sha256": "85a9e1910f457600ca38b37d5705fe959f61171e8e8dae5eed081202c378195f",
+          "rootHash": "19f49cdd0656b9b3895559560f3c20f1c9c33496a36f21371f03267485e7f86d",
+          "manifest": {
+            "author": "vpavlin",
+            "category": "wallet",
+            "dependencies": [
+              "cashu_wallet_module"
+            ],
+            "description": "A Cashu e-cash wallet for Logos: balance, top up over Lightning, receive and send e-cash tokens (with QR codes), and decide which apps may spend how much, from which mint. A 12-word recovery phrase backs the wallet up and restores it on another computer. Mints are reached through Tor. A view over cashu_wallet_module, through its own backend module.",
+            "display_name": "Cashu Wallet",
+            "hashes": {
+              "assets": "08852b0a8a18a336dcc3d9688d9d4aef3d36fbd2306c8833db4994d8b00d0d74",
+              "root": "19f49cdd0656b9b3895559560f3c20f1c9c33496a36f21371f03267485e7f86d",
+              "variants": "436254663cdbd7951ab9c816304f256b84cdda2f4f3f39b7a71af55d74765335",
+              "variants/darwin-arm64": "b9ea43f45b41524e195f691cf8e505704e325e199aeb61ced3e35f5b117a1142",
+              "variants/linux-amd64": "ae73af93bc677c12b3b810529597d7c9907bf497db424155afa142af31b9276e",
+              "variants/linux-arm64": "a49c6d638f21ab45c0f3b7f92febc0fa2e786b336785cb1428821f15431c4644"
+            },
+            "icon": "assets/icon.png",
+            "main": {
+              "darwin-arm64": "cashu_wallet_ui_backend_plugin.dylib",
+              "linux-amd64": "cashu_wallet_ui_backend_plugin.so",
+              "linux-arm64": "cashu_wallet_ui_backend_plugin.so"
+            },
+            "manifestVersion": "0.7.0",
+            "name": "cashu_wallet_ui",
+            "type": "ui_qml",
+            "version": "0.4.12",
+            "view": "qml/Main.qml"
+          },
+          "icon": {
+            "path": "268ba0a2d77a2cc58c5476c21fdce89f3093a55371a7beab1a2fcfe15383611b.png",
+            "sha256": "268ba0a2d77a2cc58c5476c21fdce89f3093a55371a7beab1a2fcfe15383611b",
+            "size": 8723
           }
         }
       ]
@@ -1555,6 +1644,53 @@
             "name": "rln_gifter_module",
             "type": "core",
             "version": "0.4.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "routstr_core",
+      "versions": [
+        {
+          "releasedAt": "2026-12-16T10:29:10Z",
+          "publisherRef": "routstr_core-v0.2.5",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-routstr_core-module.lgx",
+          "size": 15397755,
+          "sha256": "91df965cf775185559806e12a3ac5b09dec5249b14e5b4666281c35fdf17c1b0",
+          "rootHash": "b1a727c906c53083842815586e9bbd01faff6dbc0dd9c5449339fb677dff8353",
+          "manifest": {
+            "author": "vpavlin",
+            "category": "ai",
+            "dependencies": [
+              {
+                "name": "tor_module",
+                "version": "~0.2.0"
+              },
+              {
+                "name": "cashu_wallet_module",
+                "version": "~0.2.7"
+              }
+            ],
+            "description": "An AI Gateway connector (ai-connector/1) for Routstr, the open market of AI nodes paid with Cashu e-cash: any node that has the model and takes your mint answers, and another is tried when one fails. Each answer is paid per request in sats from Cashu Wallet (within a weekly limit you approve), over Tor, with the change sent back. The node and its provider read the prompt, but learn neither who sent it nor an account.",
+            "display_name": "Routstr",
+            "hashes": {
+              "assets": "94e8855ab1a943ac7aa4d1df7a7a31f7d562d09c0c22f36cc349dc896d6ef2b6",
+              "root": "b1a727c906c53083842815586e9bbd01faff6dbc0dd9c5449339fb677dff8353",
+              "variants": "33c04748e5fb8948a5d06798add48eee139d69ebfa326b44dd3f72fae3a48827",
+              "variants/darwin-arm64": "19cfa4e4c995745362d98979f5fc279c69a45f2d1cb6232c16c9bf5808c29650",
+              "variants/linux-amd64": "d6a8c13bb693dbbbeb5677aedcdf73b28c7503c2653f60d9d59fd609201c92ad",
+              "variants/linux-arm64": "19bdbc739860ff02e59dd82de26025dea4d0b80207b4e8fae32ba09dcfe0b9ee"
+            },
+            "icon": "",
+            "main": {
+              "darwin-arm64": "routstr_core_plugin.dylib",
+              "linux-amd64": "routstr_core_plugin.so",
+              "linux-arm64": "routstr_core_plugin.so"
+            },
+            "manifestVersion": "0.7.0",
+            "name": "routstr_core",
+            "type": "core",
+            "version": "0.2.5"
           }
         }
       ]
