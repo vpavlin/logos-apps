@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-16T10:29:10Z",
+  "generatedAt": "2026-12-16T12:37:20Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -1856,38 +1856,89 @@
       "name": "shrooms_agents",
       "versions": [
         {
-          "releasedAt": "2026-10-15T19:24:33Z",
-          "publisherRef": "shrooms_agents-v0.52.0",
+          "releasedAt": "2026-12-16T12:37:20Z",
+          "publisherRef": "shrooms_agents-v0.68.0",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-shrooms_agents-module.lgx",
-          "size": 228735,
-          "sha256": "875abe774a21ec5b8e82a8bc7ac10c5a50e0f0dd9529326a5d25e38273f26e09",
-          "rootHash": "f6d1fd7d39de61f9a457fcdabafb36c8590b2c8a21376c9368d6ba04a1fb8dca",
+          "size": 279279,
+          "sha256": "1c83b282bfddb1a10979c4130b3c211b795757bbf234de2062ec56ec24aca622",
+          "rootHash": "68ecd055cdd47a41511a1f86cea4562e565477b0f519499f5fef63ac3da85ff6",
           "manifest": {
             "author": "",
             "category": "network",
             "dependencies": [
-              "shrooms_core"
+              "shrooms_agents_core"
             ],
-            "description": "Talk to the Claude Code sessions on this machine, and over a Shrooms mesh on your others, and approve what they want to do: streamed replies, permission prompts, files and voice notes, transcribed on the agent's machine. What grows out of the mycelium. Needs shrooms_core and shrooms-agent; a mesh only for more than one machine (docs/agents.md).",
+            "description": "Talk to the Claude Code sessions on this machine, and over a Shrooms mesh on your others, and approve what they want to do: streamed replies, permission prompts, files and voice notes, transcribed on the agent's machine. Also answers other apps' requests for AI (ai.ask, ai.chat, ai.session): Fileverse can chat about a document with one of your agents, which can search the web. What grows out of the mycelium. Needs shrooms_agents_core and shrooms-agent; a mesh only for more than one machine (docs/agents.md).",
             "display_name": "Shrooms Agents",
             "hashes": {
-              "root": "f6d1fd7d39de61f9a457fcdabafb36c8590b2c8a21376c9368d6ba04a1fb8dca",
-              "variants": "f024fa067ac770a2c547609998a11637151c605d13f6ba456a72bb27dc0a03b7",
-              "variants/linux-amd64": "82b33daa178a61fd2c68f2479ad9cd2e48153242bed08bb47acca4a7cd5a030c",
-              "variants/linux-arm64": "82b33daa178a61fd2c68f2479ad9cd2e48153242bed08bb47acca4a7cd5a030c"
+              "assets": "db506f7e57faf06655ab3e11e61b39b6196f854087c47390cc3f04aed13efb32",
+              "root": "68ecd055cdd47a41511a1f86cea4562e565477b0f519499f5fef63ac3da85ff6",
+              "variants": "05632310212c07a812ba871fffe0850c9ddf3a8eaae7bc2d27f5e57ca8174664",
+              "variants/linux-amd64": "800af3d062c5deea1e3240cfdd9e730d9967d54dec9a1df6e213085b5e044a7c",
+              "variants/linux-arm64": "800af3d062c5deea1e3240cfdd9e730d9967d54dec9a1df6e213085b5e044a7c"
             },
-            "icon": "icon.png",
+            "icon": "assets/icon.png",
             "main": {},
-            "manifestVersion": "0.3.0",
+            "manifestVersion": "0.6.0",
             "name": "shrooms_agents",
+            "provides": [
+              {
+                "intent": "ai.ask"
+              },
+              {
+                "intent": "ai.chat"
+              },
+              {
+                "intent": "ai.session"
+              }
+            ],
             "type": "ui_qml",
-            "version": "0.52.0",
+            "version": "0.68.0",
             "view": "Main.qml"
           },
           "icon": {
-            "path": "e3e915833d818c111ffc97d7f8611a4089d4b9d11f3f0abaee942853a0f63f93.png",
-            "sha256": "e3e915833d818c111ffc97d7f8611a4089d4b9d11f3f0abaee942853a0f63f93",
-            "size": 45329
+            "path": "965f541d4a30c196eedec6d1f6f797f7bc370cf394a1963ca35d35fc42d25dcc.png",
+            "sha256": "965f541d4a30c196eedec6d1f6f797f7bc370cf394a1963ca35d35fc42d25dcc",
+            "size": 33414
+          }
+        }
+      ]
+    },
+    {
+      "name": "shrooms_agents_core",
+      "versions": [
+        {
+          "releasedAt": "2026-12-16T12:37:20Z",
+          "publisherRef": "shrooms_agents_core-v0.3.1",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-shrooms_agents_core-module.lgx",
+          "size": 16132444,
+          "sha256": "c903dd9c7f371922ed2482d3c440b5af2d776f46f9ccfe2e59b737db2fbdaa91",
+          "rootHash": "e1270d0b1bed7f02e852b590502579b7d96270e919df387e3b0c61def2255d8b",
+          "manifest": {
+            "author": "",
+            "category": "network",
+            "dependencies": [],
+            "description": "The network side of Shrooms Agents: finds the coding-agent sessions on this machine and, over a Shrooms mesh, on the owner's others; follows their streams, sends messages, files and voice notes. Serves the ai-session/1 contract for Basecamp's ai.session intent, so an app such as Fileverse can chat about a document with an agent (ADR-084). Exists because a ui_qml app is sandboxed and may not open a socket or the network; this runs in its own process and can.",
+            "display_name": "Shrooms Agents Core",
+            "hashes": {
+              "assets": "c768b25087a03556e4faba73080bfdd7169457c8abb9e9ab6e394aa732dc6106",
+              "root": "e1270d0b1bed7f02e852b590502579b7d96270e919df387e3b0c61def2255d8b",
+              "variants": "e9d23a1e6383093112c34745489b2958935360fe8f00a29d8e2d4f4ceaf3f412",
+              "variants/linux-amd64": "24a16599c2b15d8c0cec8217e428ea1278d91a438466efa31dc80d10b24086ba",
+              "variants/linux-arm64": "a9fcf4d4252359bac657469a406b6597f594c050ed01f3345518ede0baf9dba5"
+            },
+            "icon": "",
+            "main": {
+              "linux-amd64": "shrooms_agents_core_plugin.so",
+              "linux-arm64": "shrooms_agents_core_plugin.so"
+            },
+            "manifestVersion": "0.6.0",
+            "name": "shrooms_agents_core",
+            "optional_dependencies": [
+              "ai_gateway_core"
+            ],
+            "type": "core",
+            "version": "0.3.1"
           }
         }
       ]
