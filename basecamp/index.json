@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-16T12:37:20Z",
+  "generatedAt": "2026-12-20T08:04:48Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -1605,6 +1605,96 @@
             "name": "reflection_core",
             "type": "core",
             "version": "0.6.4"
+          }
+        }
+      ]
+    },
+    {
+      "name": "rln_gifter",
+      "versions": [
+        {
+          "releasedAt": "2026-12-20T08:04:48Z",
+          "publisherRef": "rln_gifter-v0.1.0",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-rln_gifter-module.lgx",
+          "size": 36259,
+          "sha256": "b5999dd9b742d8ee4a8e1c3bbdc6d4837b18e55704e2467605ce584916d42e06",
+          "rootHash": "2d214c0596c570465d5dad9dc0ad11b6811bfba67efcb78b10dbe15b110b8405",
+          "manifest": {
+            "author": "",
+            "category": "system",
+            "dependencies": [
+              "rln_gifter_core"
+            ],
+            "description": "Give RLN memberships from your own Basecamp: make a gift link, send it in a private message, and the recipient's Basecamp claims a membership your wallet pays for. Also claims gifts sent to you.",
+            "display_name": "RLN Gifter",
+            "hashes": {
+              "assets": "0f3d4cf6697bbdcdd321ef2525fffa0383aba1d803e3ab65294cbd7cbb223926",
+              "root": "2d214c0596c570465d5dad9dc0ad11b6811bfba67efcb78b10dbe15b110b8405",
+              "variants": "08ec5edc12e53dd985fb41109104af3e1728bdad5ba7f38e65bb417d0c7c423f",
+              "variants/darwin-arm64": "37ca7930abc8dd37c14b41fb872b306dd9668f61a73325f89e30758874b958e2",
+              "variants/linux-amd64": "37ca7930abc8dd37c14b41fb872b306dd9668f61a73325f89e30758874b958e2",
+              "variants/linux-arm64": "37ca7930abc8dd37c14b41fb872b306dd9668f61a73325f89e30758874b958e2"
+            },
+            "icon": "assets/icon.png",
+            "main": {},
+            "manifestVersion": "0.6.0",
+            "name": "rln_gifter",
+            "type": "ui_qml",
+            "version": "0.1.0",
+            "view": "qml/Main.qml"
+          },
+          "icon": {
+            "path": "a21621c3b89f3d98a2f2d94e19bf0c3908adc7bfdd0e02b3a720714d4be11d62.png",
+            "sha256": "a21621c3b89f3d98a2f2d94e19bf0c3908adc7bfdd0e02b3a720714d4be11d62",
+            "size": 1318
+          }
+        }
+      ]
+    },
+    {
+      "name": "rln_gifter_core",
+      "versions": [
+        {
+          "releasedAt": "2026-12-20T08:04:48Z",
+          "publisherRef": "rln_gifter_core-v0.1.0",
+          "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-rln_gifter_core-module.lgx",
+          "size": 13974440,
+          "sha256": "3edb5e8b5113d17bee003a5d96a7c79be20795b8acf5ff8426153d2c7586f3f7",
+          "rootHash": "a637c5b03d920bba65e25b28564fafcab6e25c160500f324434cf74024006c98",
+          "manifest": {
+            "author": "",
+            "category": "system",
+            "dependencies": [
+              "libp2p_module",
+              "membership_allocation_module",
+              "rln_module",
+              "rln_lez_module"
+            ],
+            "description": "Your own RLN membership gifter: runs the official allocator on Basecamp's libp2p node, paid by Basecamp's RLN wallet, and accepts claims that carry one of your gift codes (auth vector gift-<id>). Also redeems gift links from other gifters.",
+            "display_name": "RLN Gifter Core",
+            "hashes": {
+              "assets": "09517238d4eda3586ae2cff18d497388e38f49dcd6c8cb579171b3b51a0363ee",
+              "root": "a637c5b03d920bba65e25b28564fafcab6e25c160500f324434cf74024006c98",
+              "variants": "2e4d1070ac2eef924aecd463bc9d1cc182f0b32b900e79b3610352a84a018bf3",
+              "variants/darwin-arm64": "9b4ccc84896bca216681fc252b0875bf49efb92311ff2cde3b6656ec801c8832",
+              "variants/linux-amd64": "7db050f41a721e9a6bd8162b838b2b62466659b2a2ffb5c27cd9a96930a20c18",
+              "variants/linux-arm64": "360c9d4f4b4b16b990e24c1a5ff61fe7e1d796807d34b65a9b3cb904770b9dd5"
+            },
+            "icon": "assets/icon.png",
+            "main": {
+              "darwin-arm64": "rln_gifter_core_plugin.dylib",
+              "linux-amd64": "rln_gifter_core_plugin.so",
+              "linux-arm64": "rln_gifter_core_plugin.so"
+            },
+            "manifestVersion": "0.6.0",
+            "name": "rln_gifter_core",
+            "type": "core",
+            "version": "0.1.0"
+          },
+          "icon": {
+            "path": "a21621c3b89f3d98a2f2d94e19bf0c3908adc7bfdd0e02b3a720714d4be11d62.png",
+            "sha256": "a21621c3b89f3d98a2f2d94e19bf0c3908adc7bfdd0e02b3a720714d4be11d62",
+            "size": 1318
           }
         }
       ]
