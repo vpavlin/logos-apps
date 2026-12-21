@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-20T08:04:48Z",
+  "generatedAt": "2026-12-21T16:30:18Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -525,33 +525,37 @@
       "name": "fileverse_core",
       "versions": [
         {
-          "releasedAt": "2026-11-25T16:48:27Z",
-          "publisherRef": "fileverse_core-v0.18.0",
+          "releasedAt": "2026-12-21T16:30:18Z",
+          "publisherRef": "fileverse_core-v0.24.4",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-fileverse_core-module.lgx",
-          "size": 37812451,
-          "sha256": "3bc24046115c06b774f5678990e38ba0bddc9749de7de8a189ff1cb6b2ac2702",
-          "rootHash": "ee109401f0b0c6a025a941418a62656e6355d2809b3e87d45592ae97d0194fc8",
+          "size": 39343252,
+          "sha256": "00ce75a2c7156f3ebc8e397f231a7b64e26b2ceed59e927ffa6cd78005ad5948",
+          "rootHash": "b594832e97405151d35629826e8a8258082d7ab07d4911f7c67179e5b16f85aa",
           "manifest": {
             "author": "vpavlin",
             "category": "productivity",
             "dependencies": [
               {
                 "name": "eth_rpc_module",
-                "version": "~0.1.0"
+                "version": ">=0.1.0"
               },
               {
                 "name": "reflection_core",
-                "version": "~0.6.2"
+                "version": ">=0.7.0"
+              },
+              {
+                "name": "storage_module",
+                "version": "^3.1.0"
               }
             ],
             "description": "Fileverse dDocs/dSheets in Logos Basecamp without Fileverse servers: share links and your own files (backup key) read from Gnosis via eth_rpc_module and hash-checked IPFS blocks, copies kept on your IPFS node (ipfs_module) and Logos Storage, Markdown drafts published to both.",
             "display_name": "Fileverse Core",
             "hashes": {
-              "root": "ee109401f0b0c6a025a941418a62656e6355d2809b3e87d45592ae97d0194fc8",
-              "variants": "d7162cdf3d96fb9977e94b2507ab50c117b1c586f9b6e5604924ca85bc356919",
-              "variants/darwin-arm64": "8ec26cf73e43d9662878a2a8e72ff351cda44a78e692ecce82c56c38614689e6",
-              "variants/linux-amd64": "27967945c86d8a57d513f18d659bd0c4d4f3c101a95f993e49072bf67dbd5184",
-              "variants/linux-arm64": "b5af5184ebd46674898beb545aaf65d20a0e235ec5ab994c0f1c7560c0adf449"
+              "root": "b594832e97405151d35629826e8a8258082d7ab07d4911f7c67179e5b16f85aa",
+              "variants": "e1e053dfd687453612e1451aab9af997a31ec8cca423d9e574c5f040fde54725",
+              "variants/darwin-arm64": "24e2c6a791a511c64feb75433f2bebef91ed39dab148bd59566a7aaae56510d7",
+              "variants/linux-amd64": "6e04c0246c182d41885c17b4b20c153ea9d133e1f38108db761c88453b8c16e1",
+              "variants/linux-arm64": "59fd8c3d43fefe0da5f79e827eadb052bd909cd3071b62e6ae2d1a67b5d5f644"
             },
             "icon": "",
             "main": {
@@ -567,12 +571,16 @@
                 "version": "~0.1.0"
               },
               {
-                "name": "storage_module",
-                "version": "~3.0.0"
+                "name": "chat_module",
+                "version": ">=0.4.1"
+              },
+              {
+                "name": "chat_module_persist",
+                "version": ">=0.4.2-dev.1"
               }
             ],
             "type": "core",
-            "version": "0.18.0"
+            "version": "0.24.4"
           }
         }
       ]
@@ -581,37 +589,42 @@
       "name": "fileverse_ui",
       "versions": [
         {
-          "releasedAt": "2026-11-26T08:10:02Z",
-          "publisherRef": "fileverse_ui-v0.22.1",
+          "releasedAt": "2026-12-21T16:30:18Z",
+          "publisherRef": "fileverse_ui-v0.29.2",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-fileverse_ui-module.lgx",
-          "size": 197299,
-          "sha256": "7af1552b842a963a96613922feccc7ec294ffe1f04c8d3f2bc5f610f623ca236",
-          "rootHash": "766a4f4acb9eae670cf46c603defe9ca4c8f670566481686782cfa71a206db99",
+          "size": 270776,
+          "sha256": "74203f30c9b7aae3dd3e29595d92089bc7d216474f94f38010b8dca271fc256a",
+          "rootHash": "7cd8f24132c74de6e6f072f20189a19a55465915f16b60745cd6ae094ece0508",
           "manifest": {
             "author": "vpavlin",
             "category": "productivity",
             "dependencies": [
               {
                 "name": "fileverse_core",
-                "version": "~0.18.0"
+                "version": "~0.24.0"
               }
             ],
             "description": "Fileverse dDocs and dSheets in Basecamp without Fileverse servers: read share links and your own files, present docs as slides, keep copies on IPFS and Logos Storage, write and publish documents.",
             "display_name": "Fileverse",
             "hashes": {
               "assets": "4b1eb7cbd7fac8797ce98475ef0f887cb778a142e75bc77053c70c82f45277e3",
-              "root": "766a4f4acb9eae670cf46c603defe9ca4c8f670566481686782cfa71a206db99",
-              "variants": "810978fde7e4d9e9469e98e812b23425cd30da9ef5ada71235671abc8375aa6d",
-              "variants/darwin-arm64": "bb65fceba109399d7fdab11341ed276cdb7f8637c19a4387c8f06d26397fa75b",
-              "variants/linux-amd64": "bb65fceba109399d7fdab11341ed276cdb7f8637c19a4387c8f06d26397fa75b",
-              "variants/linux-arm64": "bb65fceba109399d7fdab11341ed276cdb7f8637c19a4387c8f06d26397fa75b"
+              "root": "7cd8f24132c74de6e6f072f20189a19a55465915f16b60745cd6ae094ece0508",
+              "variants": "db6e23885bda9552817946f70971ce161893eb417e49a9af5361351dc4558239",
+              "variants/darwin-arm64": "05257d01b2e66f2bdbed0be1f228b70e42d6c4c67ec3b8e30f2730efb55d2c00",
+              "variants/linux-amd64": "05257d01b2e66f2bdbed0be1f228b70e42d6c4c67ec3b8e30f2730efb55d2c00",
+              "variants/linux-arm64": "05257d01b2e66f2bdbed0be1f228b70e42d6c4c67ec3b8e30f2730efb55d2c00"
             },
             "icon": "assets/icon.png",
             "main": {},
             "manifestVersion": "0.6.0",
             "name": "fileverse_ui",
+            "provides": [
+              {
+                "intent": "chat.group.open"
+              }
+            ],
             "type": "ui_qml",
-            "version": "0.22.1",
+            "version": "0.29.2",
             "view": "Main.qml"
           },
           "icon": {
@@ -1572,12 +1585,12 @@
       "name": "reflection_core",
       "versions": [
         {
-          "releasedAt": "2026-11-25T16:42:01Z",
-          "publisherRef": "reflection_core-v0.6.4",
+          "releasedAt": "2026-12-21T16:30:18Z",
+          "publisherRef": "reflection_core-v0.7.1",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-reflection_core-module.lgx",
-          "size": 79414098,
-          "sha256": "651e7924d10d09a703094890b631ca8b07dd97103f36539e633f40b019407153",
-          "rootHash": "f45f94db305f6c67809370f73f3ca77a804474312adea5317ffc788ffcf26b0f",
+          "size": 79506084,
+          "sha256": "29791332ba227ad7a22e8c08b89580d1757c8c7479d12602298eedec89e9e524",
+          "rootHash": "8b03c686e4769fadb24b5c44313969650698b01d784d6d714ea0d691bcaad7b0",
           "manifest": {
             "author": "",
             "category": "productivity",
@@ -1588,12 +1601,12 @@
             "description": "Engine of Reflection notes for Basecamp: p2panda Reflection documents (Loro text) synced over Logos Delivery (loam_core), p2panda (p2panda_core) or both.",
             "display_name": "Reflection Core",
             "hashes": {
-              "assets": "ce6a264f6faa304bc390e6344ffef6cd1574ec67a5e221100efd1c3fe5908d11",
-              "root": "f45f94db305f6c67809370f73f3ca77a804474312adea5317ffc788ffcf26b0f",
-              "variants": "d9add612573c163611200056590e826a16a864b00580163b632c8009e82b2a5a",
-              "variants/darwin-arm64": "0658edb502c46d8f0499840399037d7043a8ea813bec5caf25385be0fe5a5188",
-              "variants/linux-amd64": "8f97ef6a9e0576823c3f93093a3f411fbf360ca87cc5e79e7663d76b87ac30ab",
-              "variants/linux-arm64": "763094d4c078213bec08b15f4222c396c498e4f652aaac63f0883229b16416b7"
+              "assets": "8a18f9fb653954d4f8f38f72ec3bdb41ac0aa6618ca22b124bac21e88e6fec3d",
+              "root": "8b03c686e4769fadb24b5c44313969650698b01d784d6d714ea0d691bcaad7b0",
+              "variants": "c15670dbbb28f3197f1f4467fa5a7ba717e42904218c50549306efe2176df517",
+              "variants/darwin-arm64": "91e6d7563ce318f01466fa306e256120b62d9d37951661bedbd59f84b6079875",
+              "variants/linux-amd64": "f760b8718b9a74fb09fa3aab1489dc8c3dc09c19c6ed028d84ed9f11d2325ba7",
+              "variants/linux-arm64": "e3df5f866ec635456c4be28f8f63547b502a322c4c1119997ea71660f247c31b"
             },
             "icon": "",
             "main": {
@@ -1604,7 +1617,7 @@
             "manifestVersion": "0.6.0",
             "name": "reflection_core",
             "type": "core",
-            "version": "0.6.4"
+            "version": "0.7.1"
           }
         }
       ]
