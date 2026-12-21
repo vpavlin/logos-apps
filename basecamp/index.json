@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "repositoryName": "logos-apps",
-  "generatedAt": "2026-12-21T16:30:18Z",
+  "generatedAt": "2026-12-21T16:37:46Z",
   "packages": [
     {
       "name": "ai_gateway",
@@ -1919,32 +1919,33 @@
       "name": "shrooms",
       "versions": [
         {
-          "releasedAt": "2026-10-11T06:40:23Z",
-          "publisherRef": "shrooms-v0.14.0",
+          "releasedAt": "2026-12-21T16:37:46Z",
+          "publisherRef": "shrooms-v0.15.1",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-shrooms-module.lgx",
-          "size": 199812,
-          "sha256": "b44c68d8c3b3010143ff167583075491dba383fa0d216c34edb2cd19e750b207",
-          "rootHash": "555693d39fed601631658dd4bde06a72921efd49249f63fcd740490f018a291f",
+          "size": 313541,
+          "sha256": "2a7080241dfa05bb4eb6dc0132ab0319088b57d1424fb7c9c36e13235f966884",
+          "rootHash": "a0c6fd2e4f04d7ad72ba48fca0f3644e977acf70d758600cd2b5653d90f615b5",
           "manifest": {
             "author": "",
             "category": "network",
             "dependencies": [
               "shrooms_core"
             ],
-            "description": "Watch and run a Shrooms mesh: which peers are reachable, direct or relayed, their traffic, what every device offers and listens on, when each credential expires and the command that renews it, and the daemon's own log. Changes what the daemon can change by itself \u2014 name, node mode, services per mesh, blind relays, the domain names answer under, meshes on and off, joining and leaving one \u2014 admits a device with a Keycard through the Keycard module, and restarts it to apply them. Opens Shrooms Agents.",
+            "description": "Watch and run a Shrooms mesh: which peers are reachable, direct or relayed, their traffic, what every device offers and listens on, when each credential expires and the command that renews it, and the daemon's own log. Changes what the daemon can change by itself \u2014 name, node mode, services per mesh, blind relays, the domain names answer under, meshes on and off, joining and leaving one \u2014 admits a device with a Keycard through the Keycard module, and restarts it to apply them. Sends short text between your own devices over the mesh, and copies what they sent (ADR-083). Opens Shrooms Agents.",
             "display_name": "Shrooms",
             "hashes": {
-              "root": "555693d39fed601631658dd4bde06a72921efd49249f63fcd740490f018a291f",
-              "variants": "2def93f44df1552b2074f7f85fe2edbd51bd7ae27ca5341336da9766b2719e43",
-              "variants/linux-amd64": "a9a4b45282e0071c88f1d432df41bddb6b7ba6683fdd4487418874e29533a7fb",
-              "variants/linux-arm64": "a9a4b45282e0071c88f1d432df41bddb6b7ba6683fdd4487418874e29533a7fb"
+              "root": "a0c6fd2e4f04d7ad72ba48fca0f3644e977acf70d758600cd2b5653d90f615b5",
+              "variants": "b9fb65262097726719627b80883039497ee912a65c859f9ae5f16bf9587fec0e",
+              "variants/darwin-arm64": "7818703301a30440e7dd64e1907797d679ec2c29532eb49ec5cee04a7d42b987",
+              "variants/linux-amd64": "7818703301a30440e7dd64e1907797d679ec2c29532eb49ec5cee04a7d42b987",
+              "variants/linux-arm64": "7818703301a30440e7dd64e1907797d679ec2c29532eb49ec5cee04a7d42b987"
             },
             "icon": "icon.png",
             "main": {},
             "manifestVersion": "0.3.0",
             "name": "shrooms",
             "type": "ui_qml",
-            "version": "0.14.0",
+            "version": "0.15.1",
             "view": "Main.qml"
           },
           "icon": {
@@ -1959,12 +1960,12 @@
       "name": "shrooms_agents",
       "versions": [
         {
-          "releasedAt": "2026-12-16T12:37:20Z",
-          "publisherRef": "shrooms_agents-v0.68.0",
+          "releasedAt": "2026-12-21T16:37:46Z",
+          "publisherRef": "shrooms_agents-v0.72.1",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-shrooms_agents-module.lgx",
-          "size": 279279,
-          "sha256": "1c83b282bfddb1a10979c4130b3c211b795757bbf234de2062ec56ec24aca622",
-          "rootHash": "68ecd055cdd47a41511a1f86cea4562e565477b0f519499f5fef63ac3da85ff6",
+          "size": 440756,
+          "sha256": "c8acc838b345b0de93507b0aa6e3109f05789a41cdb96dbeaa630e3df6ce5dc0",
+          "rootHash": "96f356d57306d36dbea3e997fcfd908a7fa1b68fd5879adc15c085ee01306580",
           "manifest": {
             "author": "",
             "category": "network",
@@ -1974,11 +1975,12 @@
             "description": "Talk to the Claude Code sessions on this machine, and over a Shrooms mesh on your others, and approve what they want to do: streamed replies, permission prompts, files and voice notes, transcribed on the agent's machine. Also answers other apps' requests for AI (ai.ask, ai.chat, ai.session): Fileverse can chat about a document with one of your agents, which can search the web. What grows out of the mycelium. Needs shrooms_agents_core and shrooms-agent; a mesh only for more than one machine (docs/agents.md).",
             "display_name": "Shrooms Agents",
             "hashes": {
-              "assets": "db506f7e57faf06655ab3e11e61b39b6196f854087c47390cc3f04aed13efb32",
-              "root": "68ecd055cdd47a41511a1f86cea4562e565477b0f519499f5fef63ac3da85ff6",
-              "variants": "05632310212c07a812ba871fffe0850c9ddf3a8eaae7bc2d27f5e57ca8174664",
-              "variants/linux-amd64": "800af3d062c5deea1e3240cfdd9e730d9967d54dec9a1df6e213085b5e044a7c",
-              "variants/linux-arm64": "800af3d062c5deea1e3240cfdd9e730d9967d54dec9a1df6e213085b5e044a7c"
+              "assets": "1ce62e28c8519c717e5958d618a1c7d7a3cc2208b1bb95cf2b42e4a4b1d073f3",
+              "root": "96f356d57306d36dbea3e997fcfd908a7fa1b68fd5879adc15c085ee01306580",
+              "variants": "06f2cba829120efa10766608548454d27941555a029e9091888f16c5885fea96",
+              "variants/darwin-arm64": "dbd4b1d64a520fc9f89b95f8e754f6ff674c2ac6e3f1e8baac752e77f03faa40",
+              "variants/linux-amd64": "dbd4b1d64a520fc9f89b95f8e754f6ff674c2ac6e3f1e8baac752e77f03faa40",
+              "variants/linux-arm64": "dbd4b1d64a520fc9f89b95f8e754f6ff674c2ac6e3f1e8baac752e77f03faa40"
             },
             "icon": "assets/icon.png",
             "main": {},
@@ -1996,7 +1998,7 @@
               }
             ],
             "type": "ui_qml",
-            "version": "0.68.0",
+            "version": "0.72.1",
             "view": "Main.qml"
           },
           "icon": {
@@ -2011,12 +2013,12 @@
       "name": "shrooms_agents_core",
       "versions": [
         {
-          "releasedAt": "2026-12-16T12:37:20Z",
-          "publisherRef": "shrooms_agents_core-v0.3.1",
+          "releasedAt": "2026-12-21T16:37:46Z",
+          "publisherRef": "shrooms_agents_core-v0.4.0",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-shrooms_agents_core-module.lgx",
-          "size": 16132444,
-          "sha256": "c903dd9c7f371922ed2482d3c440b5af2d776f46f9ccfe2e59b737db2fbdaa91",
-          "rootHash": "e1270d0b1bed7f02e852b590502579b7d96270e919df387e3b0c61def2255d8b",
+          "size": 23639445,
+          "sha256": "a012d1d35c0c48ec99118c8cecfadfd49920a4bfe7055616cd5fc64de42debb6",
+          "rootHash": "43d51c2cf4b50b0bd65d9e149a86962b0d70d0f8f8abe0c8b69765e6c1bacc08",
           "manifest": {
             "author": "",
             "category": "network",
@@ -2024,14 +2026,16 @@
             "description": "The network side of Shrooms Agents: finds the coding-agent sessions on this machine and, over a Shrooms mesh, on the owner's others; follows their streams, sends messages, files and voice notes. Serves the ai-session/1 contract for Basecamp's ai.session intent, so an app such as Fileverse can chat about a document with an agent (ADR-084). Exists because a ui_qml app is sandboxed and may not open a socket or the network; this runs in its own process and can.",
             "display_name": "Shrooms Agents Core",
             "hashes": {
-              "assets": "c768b25087a03556e4faba73080bfdd7169457c8abb9e9ab6e394aa732dc6106",
-              "root": "e1270d0b1bed7f02e852b590502579b7d96270e919df387e3b0c61def2255d8b",
-              "variants": "e9d23a1e6383093112c34745489b2958935360fe8f00a29d8e2d4f4ceaf3f412",
-              "variants/linux-amd64": "24a16599c2b15d8c0cec8217e428ea1278d91a438466efa31dc80d10b24086ba",
-              "variants/linux-arm64": "a9fcf4d4252359bac657469a406b6597f594c050ed01f3345518ede0baf9dba5"
+              "assets": "8bd36ffdc3120c36f6968029d9848ff509065c62631113a60d8ef9fb097f1ad8",
+              "root": "43d51c2cf4b50b0bd65d9e149a86962b0d70d0f8f8abe0c8b69765e6c1bacc08",
+              "variants": "9666fc621372d741e5a389bddcf941d57f6a580c742ea97f3b4d4297913181ea",
+              "variants/darwin-arm64": "8fa70294a0786c82fb290e843d7ae6851f798c21825c191cbe151abcc09cd281",
+              "variants/linux-amd64": "3e576bbf8db2935e0df27fee5b43c030f2ca3573a35f1757d3e9b14bfd4246db",
+              "variants/linux-arm64": "1b08b940b8e9e873e3e8701058c7d8ebfffb0e40e216d796c6a52413e3348c53"
             },
             "icon": "",
             "main": {
+              "darwin-arm64": "shrooms_agents_core_plugin.dylib",
               "linux-amd64": "shrooms_agents_core_plugin.so",
               "linux-arm64": "shrooms_agents_core_plugin.so"
             },
@@ -2041,7 +2045,7 @@
               "ai_gateway_core"
             ],
             "type": "core",
-            "version": "0.3.1"
+            "version": "0.4.0"
           }
         }
       ]
@@ -2050,33 +2054,35 @@
       "name": "shrooms_core",
       "versions": [
         {
-          "releasedAt": "2026-10-15T19:24:33Z",
-          "publisherRef": "shrooms_core-v0.26.0",
+          "releasedAt": "2026-12-21T16:37:46Z",
+          "publisherRef": "shrooms_core-v0.31.0",
           "url": "https://raw.githubusercontent.com/vpavlin/logos-apps/refs/heads/main/basecamp/logos-shrooms_core-module.lgx",
-          "size": 8734754,
-          "sha256": "b4b4fc05250eb4b5b63fbfb16f1a7bbea6d9ae00472185b2e8a30b045b4a7166",
-          "rootHash": "8c0e822b546a893d535ca9e826605aef8568cbc32f97a18139b3943c6b024e7a",
+          "size": 12060665,
+          "sha256": "bde54a7ecf25f7186c3270a82d2a1dee91f100f087b823ee2ecab0eb1acbbc65",
+          "rootHash": "fa0b2006e922ee36fa2306ec7f000da017cff52e83a03869cfdfe938b7b4f473",
           "manifest": {
             "author": "",
             "category": "network",
             "dependencies": [],
-            "description": "Talks to a Shrooms daemon over its unix control socket: reads status and the recent log, and changes what the daemon can change on its own \u2014 name, node mode, published services per mesh, announcing them, blind relays, the domain names answer under, repeating revocations, meshes on and off, joining a mesh with an invite (on a thread of its own, since it waits for the other device), leaving one, and restarting to apply the settings that need it. Carries an invite whose credential a Keycard signs elsewhere (ADR-050); never signs, and never holds an admin key (ADR-025). Exists because a ui_qml app is sandboxed and may not open a socket; this runs in its own process and can.",
+            "description": "Talks to a Shrooms daemon over its unix control socket: reads status and the recent log, and changes what the daemon can change on its own \u2014 name, node mode, published services per mesh, announcing them, blind relays, the domain names answer under, repeating revocations, meshes on and off, joining a mesh with an invite (on a thread of its own, since it waits for the other device), leaving one, sending and taking clips between devices (ADR-083), and restarting to apply the settings that need it. Carries an invite whose credential a Keycard signs elsewhere (ADR-050); never signs, and never holds an admin key (ADR-025). Exists because a ui_qml app is sandboxed and may not open a socket; this runs in its own process and can.",
             "display_name": "Shrooms Core",
             "hashes": {
-              "root": "8c0e822b546a893d535ca9e826605aef8568cbc32f97a18139b3943c6b024e7a",
-              "variants": "4f64e901b1b62e63d0ea135455759aaeb3c9dde565d2661e1cb91d7f4d0633e9",
-              "variants/linux-amd64": "4322e3b26f929f86c5369cc327ff210b0ea010129b1a9de81a7f74452885a0ab",
-              "variants/linux-arm64": "e0a17eba007310613778504ffd59ad2a66b72b138cd52d4f579e99c164a608ad"
+              "root": "fa0b2006e922ee36fa2306ec7f000da017cff52e83a03869cfdfe938b7b4f473",
+              "variants": "d61db88146a993062a101d85f7d16134349e47ae2371c04ce41ed22e03d8cbb7",
+              "variants/darwin-arm64": "f074ba3da20348a07d07b6725759479a6f804e5f9a8e61521c9f2dab0b6cf40f",
+              "variants/linux-amd64": "5e907de4c099e4df700c346cc28f95ed7a555f985d452d27dddfa96455caa87e",
+              "variants/linux-arm64": "237bf13094072643db4d20a572b449ba3c41625f3f548260c8d3dac3d7535af5"
             },
             "icon": "",
             "main": {
+              "darwin-arm64": "shrooms_core_plugin.dylib",
               "linux-amd64": "shrooms_core_plugin.so",
               "linux-arm64": "shrooms_core_plugin.so"
             },
             "manifestVersion": "0.4.0",
             "name": "shrooms_core",
             "type": "core",
-            "version": "0.26.0"
+            "version": "0.31.0"
           }
         }
       ]
